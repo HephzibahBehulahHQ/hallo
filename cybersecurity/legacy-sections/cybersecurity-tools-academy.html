@@ -1,0 +1,51 @@
+<section class="os-panel cybersecurity-tools-academy" id="cybersecurity-tools-academy">
+<div class="os-panel-head"><span>01 / CYBER-OS™ SECURITY OPERATIONS CENTER</span><span id="cybersecurityToolsAcademyCount">LOADING TOOL CATALOGUE…</span></div>
+<div class="cyber-tools-academy-intro">
+<div><span class="os-kicker">WSL · LINUX · macOS · AUTHORISED LABS</span><h2>Cybersecurity Tools Academy</h2><p>A structured, searchable security operations catalogue. Each record shows category, purpose, platform support, installation guidance, launch reference, difficulty, safe-use requirements and official documentation. Commands are references, not a remote execution console.</p><div class="os-actions"><a class="os-btn primary" href="#cyber-os-terminal-reference">TERMINAL & SETUP ↓</a><a class="os-btn" href="#cyber-os-player-levels">PLAYER LEVELS & XP ↓</a><a class="os-btn" href="#labs">AUTHORISED LABS ↓</a></div></div>
+<label class="cyber-tools-academy-search"><span>SEARCH THE FULL TOOL CATALOGUE</span><input id="cybersecurityToolsAcademySearch" type="search" placeholder="Search tool, category, command, platform, purpose…" aria-label="Search cybersecurity tools academy"><small>Search across names, subcategories, commands, installation notes, tags and platform support.</small></label>
+</div>
+<div class="academy-filter-row"><label>FILTER CATEGORY<select id="cybersecurityToolsAcademyCategory"><option value="all">All categories</option></select></label><label>FILTER PLATFORM<select id="cybersecurityToolsAcademyPlatform"><option value="all">All platforms</option><option>WSL</option><option>Linux</option><option>macOS</option><option>Windows</option><option>Browser</option></select></label></div>
+<div class="academy-taxonomy"><div class="academy-subheading">CYBER-OS SIDEBAR TAXONOMY / CATEGORY INDEX</div><div id="cybersecurityToolsAcademyCategoryNav" class="academy-category-nav"><span>Loading categories…</span></div></div>
+<div class="academy-taxonomy"><div class="academy-subheading">SOC WORKSPACE MAP / PLANNED SIDEBAR SECTIONS</div><p>Workspace navigation blueprint for the Cyber-OS portal. Tool categories below are searchable in this Academy; workspace destinations can be connected to dedicated pages as those modules are implemented.</p><div class="academy-workspace-map">
+<span>Dashboard</span><span>Quick Launch</span><span>Terminal Center</span><span>Recon & OSINT</span><span>Attack Surface Management</span><span>Network Discovery</span><span>Web Application Security</span><span>Vulnerability Assessment</span><span>Exploitation Frameworks</span><span>Active Directory Operations</span><span>Cloud Security</span><span>Container Security</span><span>API Security</span><span>Wireless Security</span><span>Social Engineering Lab</span><span>Password & Hash Operations</span><span>Malware Analysis Lab</span><span>Reverse Engineering</span><span>Digital Forensics</span><span>Threat Hunting</span><span>Incident Response</span><span>Red Team Arsenal</span><span>Blue Team Defense</span><span>Purple Team Arena</span><span>CTF & Cyber Games</span><span>AI Security Tools</span><span>Payload Libraries</span><span>Wordlists Center</span><span>Reports & Exports</span><span>Learning Academy</span><span>Labs & Sandboxes</span><span>WSL Control Center</span><span>Linux Control Center</span><span>macOS Security Console</span><span>Settings</span>
+</div></div>
+<div id="cyber-os-terminal-reference" class="academy-setup-grid">
+<article class="academy-setup-card"><div class="academy-heading">UNIVERSAL TERMINAL ACCESS</div><p>Open the terminal for your installed environment. These commands open or inspect environments; they do not install the catalogue automatically.</p><h4>Windows WSL</h4><pre><code>wsl
+wsl -d Ubuntu
+wsl -l -v
+wsl --shutdown</code></pre><h4>Ubuntu / Linux desktop</h4><pre><code>gnome-terminal
+konsole
+xterm
+kitty
+terminator
+tmux
+screen</code></pre><h4>Kali Linux</h4><pre><code>kali
+gnome-terminal
+tmux
+screen</code></pre><h4>macOS</h4><pre><code>open -a Terminal
+open -a iTerm</code></pre><h4>WSL control center</h4><pre><code># list distributions and versions
+wsl -l -v
+
+# restart a distribution
+wsl --terminate Ubuntu
+wsl -d Ubuntu
+
+# verify tools available on PATH
+which subfinder nuclei httpx ffuf sqlmap hydra nmap</code></pre><p class="academy-note">A terminal command may not exist on every installation. WSL distributions and GUI terminal apps must already be installed.</p></article>
+<article class="academy-setup-card"><div class="academy-heading">BASE SYSTEM & CORE DEPENDENCIES</div><p>Install a small, auditable baseline first. Review package names for your distribution before expanding the toolset.</p><h4>Ubuntu / Debian / Kali</h4><pre><code>sudo apt update
+sudo apt install -y whois dnsutils curl wget jq git vim nano \
+  python3 python3-pip python3-venv pipx golang-go \
+  docker.io docker-compose nmap masscan netdiscover net-tools</code></pre><h4>Kali full metapackage (large download)</h4><pre><code>sudo apt update
+sudo apt install -y kali-linux-large</code></pre><p class="academy-note">Check free disk space and review package changes first. This metapackage can install a very large set of tools.</p><h4>Verify installed commands</h4><pre><code>command -v nmap
+command -v whois
+command -v dig
+command -v curl
+command -v python3
+which subfinder nuclei httpx ffuf sqlmap hydra nmap</code></pre><p class="academy-note">Do not install a “complete arsenal” blindly. Packages can be large, privileged, distro-specific or conflict with existing software. Review each tool’s official installation guide.</p></article>
+<article class="academy-setup-card"><div class="academy-heading">INSTALLATION POLICY & SAFETY</div><p>Cyber-OS is a reference and learning interface. It does not run commands on your computer or remotely install tools.</p><ul><li>Prefer official releases, distribution repositories and signed packages.</li><li>Inspect scripts before executing them; avoid piping remote scripts directly to a shell.</li><li>Use least privilege; do not add <code>sudo</code> unless the documented task requires it.</li><li>Use private, isolated virtual machines or intentionally vulnerable labs for active tests.</li><li>Keep API keys, passwords, private keys and captured traffic out of public logs.</li></ul><p class="academy-note">The third-party “bug bounty toolkit” script is not a default installer recommendation. If you choose to inspect it, download for review first: <code>curl -fsSLo /tmp/bug-bounty-toolkit-install.sh https://raw.githubusercontent.com/shayanrsh/bug-bounty-toolkit-install-script/main/install.sh</code>, then read it with <code>less /tmp/bug-bounty-toolkit-install.sh</code>. Do not execute it until you have audited its contents, dependencies and permissions.</p></article>
+</div>
+<div class="academy-setup-card academy-quick-launch"><div class="academy-heading">TERMINAL DASHBOARD / QUICK LAUNCH FAVOURITES</div><p>Choose a command reference to copy it. This only copies text; it does not execute it.</p><div class="quick-launch-grid" id="cyberOsQuickLaunch"></div><p class="academy-note">Commands that scan, capture traffic, test authentication, or modify a system must be limited to assets and lab environments where you have explicit permission.</p></div>
+<div id="cybersecurityToolsAcademyGrid" class="cyber-grid academy-tool-groups" aria-live="polite"><div class="detail-panel">Loading the categorized security tool catalogue…</div></div>
+<div id="cyber-os-player-levels" class="academy-setup-grid academy-gamification"><article class="academy-setup-card"><div class="academy-heading">CYBER-OS PLAYER LEVELS</div><ol><li><b>Level 1 · Recon Scout</b></li><li><b>Level 2 · Enumerator</b></li><li><b>Level 3 · Analyst</b></li><li><b>Level 4 · Operator</b></li><li><b>Level 5 · Threat Hunter</b></li><li><b>Level 6 · Reverse Engineer</b></li><li><b>Level 7 · Red Team Operator</b></li><li><b>Level 8 · Blue Team Defender</b></li><li><b>Level 9 · Purple Team Commander</b></li><li><b>Level 10 · Cyber Architect</b></li></ol></article><article class="academy-setup-card"><div class="academy-heading">XP REWARD REFERENCE</div><div class="xp-table"><div><span>Recon completed</span><b>+50 XP</b></div><div><span>Lab completed</span><b>+100 XP</b></div><div><span>CTF solved</span><b>+200 XP</b></div><div><span>Report submitted</span><b>+250 XP</b></div><div><span>Machine rooted</span><b>+500 XP</b></div><div><span>Challenge series</span><b>+1000 XP</b></div></div><p class="academy-note">These are progression rules for future learning-state integration. XP is not persisted unless a separate progress feature is connected.</p></article></div>
+<div class="cyber-tools-academy-foot">LEARN FIRST · TEST ONLY WITH AUTHORISATION · OFFICIAL DOCS · NO COMMAND EXECUTION FROM THIS PAGE</div>
+</section>
