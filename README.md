@@ -8,6 +8,7 @@ Educational source removed from AdigunControl, organised for future product work
 | --- | --- |
 | [Engineering](engineering/) | 38 formula records, calculator and electronics-reference implementations |
 | [Cybersecurity](cybersecurity/) | Changed Cyber OS learning engines, tool academy, networking and learning-section fragments |
+| [Programming](programming/) | Browser practice terminals and command-learning references |
 | [Cross-domain tools](cross-domain/) | Mega Tools execution engine, technical workbench and resource-library code covering engineering, Linux/programming, networking, data and conversions |
 | [Migration inventory](migration/inventory.json) | Source commit, original paths, checksums and existing destinations |
 | [Already relocated](migration/ALREADY_RELOCATED.md) | Material kept in its existing repository rather than copied here |

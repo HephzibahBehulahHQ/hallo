@@ -18,3 +18,5 @@ The original index remains in Global and covers:
 | Units & Engineering | 151 |
 
 Total: **1,088 indexed entries**, including reference-only tools. Do not market the index as 1,088 tested executable calculators. No separate copies by subject are created because that would duplicate the shared implementation.
+
+Legacy resource trees, project-reference data and their renderers are also preserved here. These are historical educational/portfolio resources, not the current corporate product catalogue. Cybersecurity quiz code lives in `../cybersecurity/legacy-source/quiz.js`; practice terminals live in `../programming/`.

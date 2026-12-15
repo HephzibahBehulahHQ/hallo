@@ -781,6 +781,112 @@
       "destination": "cybersecurity/legacy-sections/learning.html",
       "bytes": 282,
       "sha256": "e1aba354cb910878f4f6ccdaec65f1ce2076739d656a2e97d00be4d76a2f4490"
+    },
+    {
+      "sourcePath": "js/pentest.js",
+      "gitBlob": "34dee858af1c2e545b414d24b2b9970069ffb54e",
+      "sha256": "59f296af7f5835367dc1f099e0277319b6472416352a7b3a3ab3932e2e7bd66d",
+      "bytes": 3787,
+      "status": "already-present",
+      "destinations": [
+        {
+          "repository": "HephzibahBehulahHQ/Hephzibah-Behulah-Global",
+          "path": "js/pentest.js"
+        }
+      ]
+    },
+    {
+      "sourcePath": "js/quiz.js",
+      "gitBlob": "ef1ccd767155e1000d96f59136a14ada27993f7a",
+      "sha256": "3c435e413524c7d0608e9977214d16ee5060e8c6d6682bc84b6c140eb6b6e2cc",
+      "bytes": 8927,
+      "status": "transferred",
+      "destination": "cybersecurity/legacy-source/quiz.js"
+    },
+    {
+      "sourcePath": "js/tree-data.js",
+      "gitBlob": "04b28bba607b3110272f0080737fc0751cd77e7f",
+      "sha256": "a991de3611390ef1ce033b20852cc14f2bbfca89305b9a6b5708745680e6c1fb",
+      "bytes": 11681,
+      "status": "transferred",
+      "destination": "cross-domain/legacy-source/tree-data.js"
+    },
+    {
+      "sourcePath": "js/tree-data-home.js",
+      "gitBlob": "f03091d4c6d1a29d2d255c18cd18feafdc9f4b76",
+      "sha256": "8437dcf969f617186c0a9d96ef76c736fbb52b4c9f26e793fd38969ae428d0a4",
+      "bytes": 9977,
+      "status": "transferred",
+      "destination": "cross-domain/legacy-source/tree-data-home.js"
+    },
+    {
+      "sourcePath": "js/tree-loader.js",
+      "gitBlob": "fecf54d7f5ec1dded246fac981510304d34c72bf",
+      "sha256": "ecca1ddd61ff264ef4300c336d7b3646aec0662a1ace639712c56cff1f43e0b8",
+      "bytes": 1916,
+      "status": "transferred",
+      "destination": "cross-domain/legacy-source/tree-loader.js"
+    },
+    {
+      "sourcePath": "js/osint-tree.js",
+      "gitBlob": "981815df2d12ea9f32c06ddfa62eac0b96820ac7",
+      "sha256": "e71e32590655494b5909cd4b85010da6775c90e8dd1b5a4dbe0718a6c4a26d7f",
+      "bytes": 12494,
+      "status": "transferred",
+      "destination": "cross-domain/legacy-source/osint-tree.js"
+    },
+    {
+      "sourcePath": "js/projects-data.js",
+      "gitBlob": "cdd8bfd1e4fe0c3d4da110daa7eda1c0bd4459b9",
+      "sha256": "b71a0d89aefbbd59ed8820139e913d3e1f1d3bdc740ded8db431e8221c7ddcfa",
+      "bytes": 4744,
+      "status": "transferred",
+      "destination": "cross-domain/legacy-source/projects-data.js"
+    },
+    {
+      "sourcePath": "js/intelligence-hub.js",
+      "gitBlob": "295794b0ec62f11767ad14608c04b83bc0592e5a",
+      "sha256": "bc71198fbba0733f2dba4f5aa9bd9d8a2f3405bfafdcda72f3088d92b51fcac0",
+      "bytes": 21353,
+      "status": "already-present",
+      "destinations": [
+        {
+          "repository": "HephzibahBehulahHQ/Hephzibah-Behulah-Global",
+          "path": "js/intelligence-hub.js"
+        }
+      ]
+    },
+    {
+      "sourcePath": "js/intelligence-map.js",
+      "gitBlob": "0ea8ed71f22f34b780a07dd33cebb9156e3f087a",
+      "sha256": "4b57c39157e503f123b10c0a207439c28189b42d2b2213429e32507fd76c389b",
+      "bytes": 5050,
+      "status": "transferred",
+      "destination": "cross-domain/legacy-source/intelligence-map.js"
+    },
+    {
+      "sourcePath": "js/terminal-emulator.js",
+      "gitBlob": "238fe6570eb5dd3de28827137f514edd8a3fa058",
+      "sha256": "e2bb25ec609631ed4d3bb1c3eaebbfbd297034fe1a2abc427769560d4666828d",
+      "bytes": 13069,
+      "status": "transferred",
+      "destination": "programming/legacy-source/terminal-emulator.js"
+    },
+    {
+      "sourcePath": "js/terminal-expansion.js",
+      "gitBlob": "fb20647952e0d202776219763ede3c296a455546",
+      "sha256": "55b1eb6b2ae7a3977262b8ca4d63471c7003c1c2c52d982722c12af3f840342c",
+      "bytes": 182012,
+      "status": "transferred",
+      "destination": "programming/legacy-source/terminal-expansion.js"
+    },
+    {
+      "sourcePath": "js/terminal.js",
+      "gitBlob": "9e1f1741a69f3e92e5d3a77a5dc2b108014e528a",
+      "sha256": "ce7c886e01ff88e7fa5aca42da20d24f28df9cc3876b01b3ba3c1f9001911a0b",
+      "bytes": 42729,
+      "status": "transferred",
+      "destination": "programming/legacy-source/terminal.js"
     }
   ]
 }

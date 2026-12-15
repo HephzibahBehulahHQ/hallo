@@ -34,6 +34,9 @@ Exact Git blob comparison covered 22 Adigun product repositories plus Global. Ex
 | `cyber-os/source-registry.js` | [HephzibahBehulahHQ/Hephzibah-Behulah-Global/cyber-os/source-registry.js](https://github.com/HephzibahBehulahHQ/Hephzibah-Behulah-Global/blob/main/cyber-os/source-registry.js) |
 | `packages/shared-data/data/source-library.json` | [HephzibahBehulahHQ/Hephzibah-Behulah-Global/packages/shared-data/data/source-library.json](https://github.com/HephzibahBehulahHQ/Hephzibah-Behulah-Global/blob/main/packages/shared-data/data/source-library.json) |
 
+| `js/pentest.js` | [HephzibahBehulahHQ/Hephzibah-Behulah-Global/js/pentest.js](https://github.com/HephzibahBehulahHQ/Hephzibah-Behulah-Global/blob/main/js/pentest.js) |
+| `js/intelligence-hub.js` | [HephzibahBehulahHQ/Hephzibah-Behulah-Global/js/intelligence-hub.js](https://github.com/HephzibahBehulahHQ/Hephzibah-Behulah-Global/blob/main/js/intelligence-hub.js) |
+
 ## Book archive
 All 70 books indexed by the former Admin source library were found at matching paths and byte sizes in AdigunCyberSpace. They remain there; no books are duplicated or republished. CyberSpace’s public curated library is separate from its private legacy archive.
 
