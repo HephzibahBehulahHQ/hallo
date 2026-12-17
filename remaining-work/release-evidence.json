@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 673,
-    "distinct": 672,
+    "rows": 665,
+    "distinct": 665,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1308,6 +1308,171 @@
       ],
       "sourceNature": "Name-only source entries with explicit nonlinear physical contracts; no generic runner or linear-unit substitution.",
       "sourceRows": 5,
+      "newNativeCards": 0,
+      "nativeCalculatorCards": 292
+    },
+    {
+      "id": "notation-statistical-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "localCommit": "fe5513d64190f4e6538d545bfea698fdd3532be0",
+        "tree": "01dcaabdd556d0e74785c420f6cca33ad09d7d81",
+        "parent": "4719c3863d3c98de440390006f18c72610d5e152",
+        "sourceNames": 7,
+        "sourceRows": 8,
+        "newCards": 0,
+        "totalCards": 292,
+        "liveVerified": true,
+        "published": true,
+        "localSuite": {
+          "total": 777,
+          "passed": 736,
+          "failed": 0,
+          "skipped": 41
+        },
+        "localFocusedTests": 10,
+        "localOwnBrowserTests": 6,
+        "localBuiltArtifactSeconds": 67,
+        "releaseGate": "Wait for PR102 production acceptance and its hallo cleanup; then rebase only this commit onto actual PR102 main before publication.",
+        "scope": "Two number-format modes plus five exact statistical deduplications in existing tools; no new cards.",
+        "pullRequest": 103,
+        "head": "4145b44279b43971bb5f7d9afc933d5b78b46a74",
+        "prCI": 50144769404,
+        "codeQL": 50144758362,
+        "prCIConclusion": "success",
+        "codeQLConclusion": "success",
+        "ciTests": {
+          "total": 815,
+          "passed": 814,
+          "failed": 0,
+          "skipped": 1
+        },
+        "decibelCleanupVerified": true,
+        "decibelCleanupMain": "5c545b361fdb8f1c76014c06027356c11cfcc7d8",
+        "halloBacklogBeforeSha256": "abc5cf5d73536feb88657a5daf617b432b7242c2ed51e2d42bdb54164647ad51",
+        "commit": "96838822e9151e40058c601d2b0943f163145d7a",
+        "mainCI": 50149210442,
+        "mainCodeQL": 50149210483,
+        "mainCodeQLConclusion": "success",
+        "productionRun": 50163352154,
+        "productionJob": 154691917720,
+        "productionAttempt": 1,
+        "productionConclusion": "success",
+        "featureAccepted": true,
+        "firstFailure": "pending-notation-production-attempt1-failure.log",
+        "failure": "Before publication, dedicated decibel export browser test timed out waiting30s for download; root cause not established.",
+        "targetedRecheck": "Exact tests/decibel-browser.test.js passed all six-mode four-language desktop/mobile actual JSON exports in11s; notation-production-export-recheck.log",
+        "retryJustification": "PR/main CI had passed; exact failing test now passes unchanged. One unchanged full job retry only.",
+        "secondFailure": "pending-notation-production-attempt2-failure.log",
+        "prerequisiteCorrections": [
+          {
+            "pr": 105,
+            "main": "726b5ceb72f92acd0191f10acbc558ef2439d9f1",
+            "production": 50159787436,
+            "conclusion": "failure",
+            "purpose": "Match Node24 and expose underlying export failure",
+            "observed": "eleventh rapid download blocked by Chromium; application not published"
+          },
+          {
+            "pr": 106,
+            "head": "3b19de61aa381c0828eb62561358b0444d024d2f",
+            "ci": 50161181061,
+            "security": 50161175976,
+            "conclusion": "success",
+            "purpose": "Separate independent locale/viewport test sessions, all48actualdownloads asserted",
+            "main": "96838822e9151e40058c601d2b0943f163145d7a",
+            "production": 50163352154
+          }
+        ],
+        "originalImplementation": {
+          "main": "ba450f2134f02c817e68fdd12b90a8c7f859c85a",
+          "localCommit": "fe5513d64190f4e6538d545bfea698fdd3532be0",
+          "tree": "3b4cce42c9b0a62164d9ae0c4eb95adbc1e8f8ba",
+          "production": 50150327085,
+          "conclusion": "failure",
+          "attempts": 2
+        },
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "productionSuite": {
+          "total": 815,
+          "passed": 814,
+          "failed": 0,
+          "skipped": 1
+        },
+        "productionVerificationSeconds": 46,
+        "workerVersion": "50cbf10e-d86a-421c-8f30-21d4eb3bcdc0",
+        "evidence": "pending-notation-final-production-evidence.log",
+        "resolvedCause": "Chromium blocked eleventh rapid download in one test page; isolated independent locale/viewport sessions preserve all48actualexports and allbrowserprotections/timeouts."
+      },
+      "records": [
+        {
+          "sourceName": "Scientific Notation",
+          "nativeToolId": "units",
+          "notation": "scientific",
+          "sourceCategories": [
+            "Units & Engineering"
+          ],
+          "scope": "Display a finite converted scalar using 1–15 significant digits. Scientific notation uses a single leading digit and decimal exponent. This changes representation, not the underlying calculation or physical measurement accuracy."
+        },
+        {
+          "sourceName": "Engineering Notation",
+          "nativeToolId": "units",
+          "notation": "engineering",
+          "sourceCategories": [
+            "Units & Engineering",
+            "Units & Engineering"
+          ],
+          "scope": "Display a finite converted scalar using 1–15 significant digits. Engineering notation uses an exponent divisible by three, including rounding across exponent boundaries. This changes representation, not the underlying calculation or physical measurement accuracy."
+        },
+        {
+          "sourceName": "True Positive Rate",
+          "nativeToolId": "classification-metrics",
+          "metric": "recallPercent",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "scope": "Binary TPR = 100 TP/(TP+FN), displayed by the existing recall metric. Undefined when there are no actual positives; not a zero score or an ROC curve."
+        },
+        {
+          "sourceName": "Precision Recall",
+          "nativeToolId": "classification-metrics",
+          "metric": "precisionPercent,recallPercent",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "scope": "Existing binary classification counts mode displays precision 100 TP/(TP+FP) and recall 100 TP/(TP+FN), with independent undefined-denominator states. Not a multiclass aggregate or PR curve."
+        },
+        {
+          "sourceName": "Specificity",
+          "nativeToolId": "classification-metrics",
+          "metric": "specificityPercent",
+          "sourceCategories": [
+            "Data & Analytics"
+          ],
+          "scope": "Binary specificity = 100 TN/(TN+FP), with an explicit undefined state when no actual negatives exist."
+        },
+        {
+          "sourceName": "Sensitivity",
+          "nativeToolId": "classification-metrics",
+          "metric": "recallPercent",
+          "sourceCategories": [
+            "Data & Analytics"
+          ],
+          "scope": "Binary sensitivity is the same recall/TPR quantity 100 TP/(TP+FN), not a new calculator or sensor-accuracy estimate."
+        },
+        {
+          "sourceName": "Pearson Correlation",
+          "nativeToolId": "ai-model-error-change",
+          "metric": "correlation",
+          "sourceCategories": [
+            "Data & Analytics"
+          ],
+          "scope": "Existing paired-data mode computes centered Pearson r from two actual numeric series. Constant columns produce an undefined correlation, not zero. Correlation does not establish causation or model calibration."
+        }
+      ],
+      "sourceNature": "Eight name-only source rows resolve to two output-format modes and five verified existing statistical contracts, with no new cards.",
+      "sourceRows": 8,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
     }
