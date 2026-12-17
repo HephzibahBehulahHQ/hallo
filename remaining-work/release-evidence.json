@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 663,
-    "distinct": 663,
+    "rows": 658,
+    "distinct": 658,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1576,6 +1576,117 @@
       "sourceRows": 2,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
+    },
+    {
+      "id": "ipv4-address-plan-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunCyberSpace",
+      "receipt": {
+        "pullRequest": 33,
+        "head": "6c18d81e277168df5c92c8320e8d1d5892760920",
+        "tree": "62038d83c5e1dda3cc5aa6d09765903203cfe5c6",
+        "localCommit": "9df3d868cbf892d513b31ef068db98842b00da3e",
+        "parent": "d2c47f7e43a604b246e9bb99aa750c9997d51c71",
+        "sourceNames": 5,
+        "sourceRows": 5,
+        "newTools": 0,
+        "totalAnalysisModes": 22,
+        "published": true,
+        "merged": true,
+        "liveVerified": true,
+        "featureAccepted": true,
+        "prCI": 50164939647,
+        "codeQL": 50164934890,
+        "localSuite": {
+          "total": 68,
+          "passed": 68,
+          "failed": 0,
+          "skipped": 0
+        },
+        "focusedModels": 13,
+        "allFourActualBrowserScriptsPassed": true,
+        "accountTestScope": "Mocked account only for UI checks; no registration/sign-in claim",
+        "browser": "Playwright1.57 Chromium143",
+        "artifactAssets": 59,
+        "additionalBugFixed": "mobile search popup extended193px leftof320px viewport; normal-click and explicitbounds regression now passes",
+        "releaseGate": "NeedPRCI/security,mergeexacthead,productionand59liveassetSHAverification. Hold5rowhallocleanupuntilTokenrates2rowcleanuporrecaptureexactCSVbeforehashwithreconciliation;donotdeleteanysourcevariant.",
+        "commit": "cfb52247859c324f4ab3eeb895623c9dbd220047",
+        "prCIConclusion": "success",
+        "codeQLConclusion": "success",
+        "learningTests": 390,
+        "homeLabJourneyPassed": true,
+        "nativeExampleSmoke": {
+          "modes": 22,
+          "completed": 22
+        },
+        "mainCI": 50165380575,
+        "mainCIConclusion": "success",
+        "mainCodeQL": 50165380416,
+        "mainCodeQLConclusion": "success",
+        "productionRun": 50165380575,
+        "productionJob": 154700023628,
+        "productionConclusion": "success",
+        "verifiedAssets": 59,
+        "liveAssetVerificationPassed": true,
+        "liveVerificationEvidence": "CYBER_IPV4_LIVE_ASSETS.json",
+        "liveBrowserStatus": "PASS actual public site, Chromium143 normalTLS",
+        "subnetBrowserVerified": true,
+        "liveBrowserEvidence": "pending-ipv4-live-browser-attached.log",
+        "liveBrowserAccountScope": "Only account requests mocked; actual published app/model/routing/layout/downloads verified",
+        "halloBacklogBeforeSha256": "dbcaa23fe1c6bcf4ed98fa38d7c1246b9c7d46e6fbfc8412550a48c0c304d31b",
+        "browserTestReadinessCorrection": "Wait for option attached after async live catalogue load; closed dropdown options are not visible",
+        "localEnvironmentTrust": "Existing operating-system proxy CA added to browser trust store in the same permitted test command; no TLS error bypass, no website config change"
+      },
+      "records": [
+        {
+          "sourceName": "IPv4 Range",
+          "sourceCategories": {
+            "Networking & IP": 1
+          },
+          "scope": "Inclusive normalized CIDR network-to-last address range, /0 through /32.",
+          "receiverMode": "subnet",
+          "receiverURL": "https://adiguncyberspace.hephzibahbehulah.com/#studio/tools/subnet"
+        },
+        {
+          "sourceName": "Network Range",
+          "sourceCategories": {
+            "Networking & IP": 1
+          },
+          "scope": "Same normalized CIDR range as IPv4 Range; one native subnet mode, no separate card.",
+          "receiverMode": "subnet",
+          "receiverURL": "https://adiguncyberspace.hephzibahbehulah.com/#studio/tools/subnet"
+        },
+        {
+          "sourceName": "Subnet Host Count",
+          "sourceCategories": {
+            "Networking & IP": 1
+          },
+          "scope": "CIDR address count and conventional usable-host count, including RFC3021 /31 and /32 host routes. Not public routability.",
+          "receiverMode": "subnet",
+          "receiverURL": "https://adiguncyberspace.hephzibahbehulah.com/#studio/tools/subnet"
+        },
+        {
+          "sourceName": "Host Bits",
+          "sourceCategories": {
+            "Networking & IP": 1
+          },
+          "scope": "32 minus CIDR prefix length.",
+          "receiverMode": "subnet",
+          "receiverURL": "https://adiguncyberspace.hephzibahbehulah.com/#studio/tools/subnet"
+        },
+        {
+          "sourceName": "Subnet Bits",
+          "sourceCategories": {
+            "Networking & IP": 1
+          },
+          "scope": "CIDR network-prefix length only. No classful parent or borrowed-bit count is inferred.",
+          "receiverMode": "subnet",
+          "receiverURL": "https://adiguncyberspace.hephzibahbehulah.com/#studio/tools/subnet"
+        }
+      ],
+      "sourceNature": "Unmatched names from the removed generic arithmetic runner; actual IPv4/CIDR scopes defined by the receiving manifest.",
+      "sourceRows": 5,
+      "newNativeTools": 0,
+      "nativeAnalysisModes": 22
     }
   ]
 }
