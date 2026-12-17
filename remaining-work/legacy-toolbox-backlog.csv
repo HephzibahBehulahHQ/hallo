@@ -454,8 +454,6 @@ MTTR Security,Cybersecurity,requires domain-variable/equation/UI review; old run
 Detection Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Alert Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 False Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-True Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Precision Recall,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Risk Reduction,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Control Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Asset Exposure,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
@@ -579,13 +577,10 @@ MAD,Data & Analytics,requires domain-variable/equation/UI review; old runner is 
 Skewness,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Kurtosis,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Covariance,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
-Pearson Correlation,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Spearman Correlation,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Regression Slope,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Regression Intercept,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 SMAPE,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
-Specificity,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
-Sensitivity,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 ROC AUC Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Proportion CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Mean CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
@@ -643,8 +638,6 @@ Histogram Bins,Data & Analytics,requires domain-variable/equation/UI review; old
 Scatter Plot Guide,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Temperature Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Ratio Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Scientific Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Working Days,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Business Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Cone Volume,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
@@ -660,7 +653,6 @@ Complex Magnitude,Units & Engineering,requires domain-variable/equation/UI revie
 Complex Phase,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Matrix Dimension,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Linear Equation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Mass Flow Rate,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Density,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Specific Gravity,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
