@@ -244,7 +244,6 @@ Control Panel Checklist,Automation & PLC,requires domain-variable/equation/UI re
 Commissioning Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 FAT Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 SAT Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
-IPv4 Range,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 IPv4 Supernet,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 IPv4 Subnet Split,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 IPv6 Prefix,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
@@ -254,8 +253,6 @@ IPv6 Subnet ID,Networking & IP,requires domain-variable/equation/UI review; old 
 IPv6 Interface ID,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 IPv6 Prefix Length,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 Binary Subnetting,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
-Subnet Bits,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
-Host Bits,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 VLSM Planner,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 CIDR Aggregation,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 CIDR Deaggregation,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
@@ -305,10 +302,8 @@ TLS Port Helper,Networking & IP,requires domain-variable/equation/UI review; old
 Common Port Lookup,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 Protocol Port Lookup,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 Well Known Ports,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
-Subnet Host Count,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 Route Summarizer,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 Default Gateway,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
-Network Range,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 DHCP Lease Time,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 NAT Port Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
 PAT Port Mapping,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
