@@ -1,0 +1,766 @@
+name,category,status
+ADC Voltage,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Logic Level Check,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Fuse Energy,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Thermistor Beta,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Contact Load,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Switch Rating,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Connector Current,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Ground Fault Current,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Short Circuit Estimate,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Inrush Current,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Surge Energy,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Battery Discharge Time,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Solar Energy,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Solar Runtime,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Resistor Colour Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Resistor Tolerance,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Capacitor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Inductor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+SMD Resistor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+SMD Capacitor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Low Pass Cutoff,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+High Pass Cutoff,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Band Pass Center,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Notch Frequency,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Op-Amp Gain,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Differential Gain,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Comparator Threshold,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Schmitt Trigger Threshold,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Binary to Hex,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Hex to Binary,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Binary Addition,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Binary Subtraction,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Two's Complement,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Bitwise AND,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Bitwise OR,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Bitwise XOR,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Gray Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+ASCII Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+BCD Converter,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Boolean Simplifier,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Karnaugh Map Helper,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Logic Gate Truth Table,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Flip-Flop Frequency,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Counter Modulus,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Clock Divider,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Flash Size,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Microcontroller GPIO Budget,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
+Breaker Selection,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Fuse Selection,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+RCD Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+RCD Test Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Protective Conductor,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+PE Conductor,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Neutral Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Three-Phase Load,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Load Diversity,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Connected Load,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Maximum Demand,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Installation Power,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Circuit Power,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Lighting Load,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Socket Load,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Motor Circuit,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Heating Circuit,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Cable Length,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Cable Resistance,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Short Circuit Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Prospective Fault Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Breaking Capacity,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Breaker Coordination,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Selectivity Check,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Overload Check,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Cable Derating,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Ambient Derating,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Grouping Derating,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Thermal Derating,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Installation Temperature,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+IP Rating Lookup,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+IK Rating Lookup,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Protection Class,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Insulation Class,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Touch Voltage,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Step Voltage,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Earth Electrode Resistance,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Ground Rod Resistance,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Ground Grid Resistance,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Lightning Risk Notes,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Surge Protection,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+SPD Selection,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Type 1 SPD,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Type 2 SPD,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Type 3 SPD,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Residual Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Capacitor Bank,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Meter Reading,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Energy Bill Estimate,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Operating Hours,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Tariff Cost,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Standby Cost,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Load Profile,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Peak Demand,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Transformer Loading,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Transformer Utilization,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+UPS Runtime,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Inverter Sizing,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Battery Series Count,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Battery Parallel Count,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Cable AWG Metric,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+AWG to mm2,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+mm2 to AWG,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Conductor Weight,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Copper Resistance,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Aluminium Resistance,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Busbar Current,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Busbar Voltage Drop,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Busbar Temperature,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Panel Heat,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Enclosure Volume,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+DIN Rail Space,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Terminal Count,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Wire Ferrule Size,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Crimp Ratio,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Torque Conversion,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Screw Torque,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Terminal Torque,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Cable Bend Radius,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Cable Pull Estimate,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Conduit Diameter,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Junction Box Fill,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Distribution Board Fill,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Phase Sequence,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Phase Angle,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Frequency Check,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Supply Variation,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Motor Protection,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Contactor Selection,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Overload Relay,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Thermal Relay,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Emergency Stop Circuit,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Safety Relay Logic,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Control Transformer,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Control Fuse,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Control Voltage,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+PLC Power Budget,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Industrial Power Budget,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Site Load Summary,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Electrical Inspection Checklist,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Test Interval Planner,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+Maintenance Interval,Electrical Installation,requires domain-variable/equation/UI review; old runner is generic
+PLC Memory Estimate,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Digital Input Budget,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Digital Output Budget,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Analog Input Scaling,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Analog Output Scaling,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+0-20mA Scaling,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sensor Range Scaling,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Engineering Unit Scaling,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Signal Conversion,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PLC Timer Preset,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PLC Counter Preset,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pulse Frequency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Encoder PPR,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Encoder RPM,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Encoder Resolution,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Stepper Steps,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Stepper RPM,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Servo Speed,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Servo Torque,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Lead Screw Speed,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Linear Motion,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pneumatic Force,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pneumatic Cylinder,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Hydraulic Force,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Hydraulic Flow,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Valve Cv Estimate,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Valve Flow,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pump Head,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pump Flow,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pump Power,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Fan Affinity,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Conveyor Speed,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Conveyor Throughput,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Belt Length,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Motor Gearbox,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Industrial Ethernet,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Modbus RTU Frame,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Modbus TCP Port,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+CAN Bit Timing,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+CAN Baud Rate,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PROFINET Notes,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+EtherNet/IP Notes,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+OPC UA Notes,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+MQTT Topic Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+MQTT Payload Size,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+SCADA Tag Count,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+HMI Resolution,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Alarm Priority,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Alarm Deadband,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Process Deadband,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PID Proportional,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PID Integral,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PID Derivative,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PID Tuning,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PID Output,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Control Loop Cycle,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sampling Frequency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Nyquist Frequency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sensor Sampling,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Filter Time Constant,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Exponential Average,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Signal Noise Ratio,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sensor Accuracy,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sensor Resolution,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sensor Repeatability,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sensor Hysteresis,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Calibration Error,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Calibration Interval,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Linear Sensor Error,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+ADC Counts,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+DAC Counts,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PLC Address Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Memory Address Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+IEC Timer Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+IEC Counter Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+State Machine Table,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Sequence Step Planner,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Interlock Matrix,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Permissive Matrix,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Cause Effect Matrix,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+I/O List Builder,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Tag Naming Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Alarm Naming Helper,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PLC Network Budget,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Industrial IP Plan,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+OT Subnet Planner,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Device Count,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Network Load,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Cycle Time Budget,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Response Time Budget,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Safety Margin,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Machine Availability,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+OEE Availability,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+OEE Performance,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+OEE Quality,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Overall Equipment Effectiveness,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+MTBF,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+MTTR,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Maintenance Window,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Production Capacity,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Cycle Throughput,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Downtime Cost,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Energy per Unit,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Compressed Air Cost,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Steam Energy,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Pump Efficiency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Motor Efficiency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Drive Efficiency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+VFD Frequency,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+VFD Motor Speed,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+VFD Acceleration,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+VFD Deceleration,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+PLC Documentation Index,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Control Panel Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+Commissioning Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+FAT Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+SAT Checklist,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
+IPv4 Range,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv4 Supernet,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv4 Subnet Split,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv6 Prefix,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv6 Address Compression,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv6 Expansion,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv6 Subnet ID,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv6 Interface ID,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IPv6 Prefix Length,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Binary Subnetting,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Subnet Bits,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Host Bits,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+VLSM Planner,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+CIDR Aggregation,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+CIDR Deaggregation,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Public IP Check,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Loopback Check,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Multicast Check,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Link Local Check,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+APIPA Check,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+MAC Address Format,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+MAC Vendor Prefix,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+EUI-64,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Hexadecimal Converter,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Decimal IP Converter,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Binary IP Converter,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IP to Integer,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Integer to IP,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Ephemeral Port Range,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+TCP Header Fields,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+UDP Header Fields,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+TCP Window,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+TCP MSS,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+TCP MTU,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+MTU Path,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Fragmentation Size,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Packet Size,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Throughput Estimate,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Latency Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Jitter,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Packet Loss,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Network Availability,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+DNS Record Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+A Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+AAAA Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+CNAME Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+MX Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+TXT Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+PTR Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+SRV Record,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+SOA Fields,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+DNS TTL,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+DNS Cache Time,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+HTTP Status Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+HTTP Header Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+URL Parser,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Unicode Converter,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+TLS Port Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Common Port Lookup,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Protocol Port Lookup,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Well Known Ports,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Subnet Host Count,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Route Summarizer,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Default Gateway,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Network Range,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+DHCP Lease Time,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+NAT Port Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+PAT Port Mapping,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+ARP Table Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+VLAN ID Range,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+VLAN Tag Size,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+802.1Q Frame,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Ethernet Frame,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Ethernet Payload,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Wi-Fi Channel Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Wi-Fi 2.4GHz Channels,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Wi-Fi 5GHz Channels,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Wi-Fi 6 Channel Width,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Signal dBm to mW,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+mW to dBm,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+dBm Link Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Free Space Path Loss,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Radio Link Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Antenna Gain,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Cable RF Loss,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Fresnel Zone,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Fiber Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Optical Power Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Fiber Distance,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+PoE Power Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+PoE Voltage Drop,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Switch Port Budget,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Switch Backplane,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Router Throughput,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Firewall Throughput,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+VPN Throughput,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Network Capacity,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Traffic Rate,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Packets per Second,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+QoS Queue,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+DSCP Helper,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Bandwidth per User,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+VoIP Bandwidth,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Video Bandwidth,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Network Documentation,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+IP Address Plan,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Subnet Inventory,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Device Inventory,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Network Troubleshooting,Networking & IP,requires domain-variable/equation/UI review; old runner is generic
+Password Entropy,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Password Length,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Passphrase Strength,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Hash Length,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Hash Output Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Hex Entropy,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Binary Entropy,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Shannon Entropy,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Base64 Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Encoding Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+File Hash Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SHA-256 Length,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SHA-512 Length,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+MD5 Length,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+HMAC Input Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+AES Block Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+AES Key Sizes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+RSA Key Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+ECC Key Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+TLS Version Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Certificate Expiry,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Certificate Lifetime,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Certificate SAN Check,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+PEM Format Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+CSR Field Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+X.509 Field Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+CVSS Vector Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+CVSS Base Metric Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Security Risk Matrix,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Risk Score,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Likelihood Score,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Impact Score,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Asset Criticality,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Threat Priority,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Vulnerability Priority,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Patch Priority,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Incident Severity,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Incident Timeline,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+IOC Format Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+IPv4 IOC Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Domain IOC Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+URL IOC Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Hash IOC Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Email IOC Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+YARA String Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Sigma Field Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Regex Character Class,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Regex Quantifier,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Regex Anchor,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+URL Regex,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Email Regex,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+IPv4 Regex,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+MAC Regex,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+UUID Regex,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+JWT Header Decoder,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+JWT Payload Decoder,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+JWT Time Claims,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+JWT Expiry Check,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+JWT Base64 Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+OAuth Scope Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+HTTP Method Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Cookie Attribute Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+CORS Header Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+CSP Directive Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+HSTS Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SRI Hash Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Security Header Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+OWASP Category Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+OWASP ASVS Map,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+OWASP API Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+OWASP Top 10 Map,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SQL Injection Concept,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+XSS Context Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+CSRF Token Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SSRF Concept Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Path Traversal Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Command Injection Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Authentication Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Authorization Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Session Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+MFA Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Password Policy,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Account Lockout,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Access Review,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Least Privilege,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Zero Trust Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Network Segmentation,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Firewall Rule Review,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+IDS Alert Triage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SIEM Field Mapper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Log Normalizer,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Timestamp Converter,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Epoch Converter,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+UTC Offset,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+IOC Timeline,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Incident SLA,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+MTTD,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+MTTR Security,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Detection Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Alert Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+False Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+True Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Precision Recall,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Confusion Matrix,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Risk Reduction,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Control Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Asset Exposure,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Vulnerability Density,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Patch Compliance,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Security Training Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Phishing Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Backup Recovery Point,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+RTO Calculator,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+RPO Calculator,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Data Retention,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Log Retention,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Storage Estimate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Forensic Image Size,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Disk Acquisition Time,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Evidence Hash Log,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Chain of Custody,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+File Signature Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Magic Bytes Lookup,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+PE Header Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+ELF Header Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+PCAP Size Estimate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Packet Capture Filter,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+BPF Filter Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Nmap Port Range,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Service Enumeration Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Linux Permission Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+chmod Octal,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Process Signal Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Cron Expression Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SSH Key Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+SSH Port Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Sudoers Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Container Security Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Kubernetes Security Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Cloud IAM Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Secret Exposure Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Threat Model STRIDE,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Attack Surface Inventory,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
+Process Count,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Thread Count,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Date Difference,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Time Zone Offset,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+CSV Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+YAML Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+ASCII Table,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Whitespace Visualizer,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HTML Escape,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HTML Unescape,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HTML Entity,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+CSS Unit Converter,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Pixels to Rem,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Rem to Pixels,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Viewport Size,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HSL Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+CSS Gradient,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Octal Converter,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Binary Converter,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Decimal Converter,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python List Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Dict Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Set Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Tuple Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Slice Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Range Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Regex,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Datetime,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python JSON,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python CSV,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Random Seed,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Python Big O Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+JavaScript JSON,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+JavaScript Date,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+JavaScript Regex,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+JavaScript Array,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+JavaScript Object,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+JavaScript Promise Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Git Commit Message,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Git Branch Name,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Git Ignore Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Git Diff Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Git Line Endings,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Semantic Version,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Version Compare,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+UUID Generator,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+ULID Format,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Hash String,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SHA-256 Browser Hash,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Text Encoding,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+File Extension Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+MIME Type Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HTTP Method,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HTTP Status,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+HTTP Content Type,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+API Endpoint Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Query String Builder,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+URL Path Builder,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Webhook Payload Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Environment Variable Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Docker Port Mapping,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Docker Resource Limit,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Docker Image Size,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Container Port Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Kubernetes Port Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Kubernetes Resource Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL SELECT Builder,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL WHERE Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL JOIN Map,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL GROUP BY Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL Date Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL String Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+SQL Pagination,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Database Size,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Index Selectivity,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Query Cost Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+CSV Column Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Data Cleaning Checklist,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Sampling Size,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Confusion Matrix,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
+Percentile,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Quartile,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+MAD,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Skewness,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Kurtosis,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Covariance,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Pearson Correlation,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Spearman Correlation,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Regression Slope,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Regression Intercept,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+SMAPE,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Specificity,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Sensitivity,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Confusion Matrix,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+ROC AUC Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Proportion CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Mean CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+T Test Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Chi Square Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+ANOVA Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Index Number,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Simple Forecast,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Trend Line,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Seasonality Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Stratified Split,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Class Balance,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Imbalance Ratio,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Cardinality,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Normalization,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Robust Scaling,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Label Encoding,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Target Encoding Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Log Transform,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Power Transform,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Box Cox Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Correlation Matrix,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Feature Importance,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Permutation Importance,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Data Leakage Checklist,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Model Validation,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Hyperparameter Count,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Learning Rate,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Batch Size,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Epoch Count,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Parameter Count,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Overfitting Check,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Underfitting Check,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Bias Variance,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Baseline Score,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Lift,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Gain Chart Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Cohort Retention,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Customer Lifetime Value,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Monthly Recurring Revenue,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Annual Recurring Revenue,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Growth Forecast,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Conversion Funnel,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Funnel Dropoff,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+SQL Percentile,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Pandas Pivot Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Pandas Duplicates,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Data Dictionary,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+KPI Definition,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Dashboard Metric,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Control Chart,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Process Capability,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Pareto Helper,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Histogram Bins,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Scatter Plot Guide,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
+Length Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Area Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Volume Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Mass Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Force Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Energy Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Power Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Pressure Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Temperature Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Time Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Frequency Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Speed Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Acceleration Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Torque Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Voltage Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Current Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Resistance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Conductance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Capacitance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Inductance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Charge Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Magnetic Flux Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Flux Density Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Illuminance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Luminance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Sound Level Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Angle Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Radians Degrees,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+kPa Bar,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+bar kPa,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+mmHg kPa,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+W BTU/h,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+BTU/h W,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+kWh MJ,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+MJ kWh,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+L gal,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+gal L,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+m3 L,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+L m3,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+kg lb,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+lb kg,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+mm inch,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+inch mm,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+m2 ft2,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+ft2 m2,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+m3 ft3,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+ft3 m3,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Pa psi,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+psi Pa,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+dB Power Ratio,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+dB Voltage Ratio,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+dBm mW,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+mW dBm,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Percent Decimal,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Decimal Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+ppm Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Percent ppm,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Ratio Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Scientific Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+SI Prefix,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Metric Prefix,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Binary Prefix,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Time Seconds,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Time Minutes,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Time Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Days Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Weeks Days,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Date Difference,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Working Days,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Business Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Cone Volume,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Box Volume,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Pipe Volume,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Surface Area,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Inverse Sine,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Inverse Cosine,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Inverse Tangent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Vector Addition,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Complex Number,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Complex Magnitude,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Complex Phase,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Matrix Dimension,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Linear Equation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Unit Prefix Helper,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Temperature Delta,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Mass Flow Rate,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Density,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Specific Gravity,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Heat Transfer,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Thermal Resistance,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Thermal Conductance,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Thermal Expansion,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Ohm Law,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Kirchhoff Voltage,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Kirchhoff Current,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
+Energy Efficiency,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
