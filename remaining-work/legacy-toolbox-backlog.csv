@@ -17,14 +17,6 @@ Notch Frequency,Electrical & Electronics,requires domain-variable/equation/UI re
 Differential Gain,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Comparator Threshold,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Schmitt Trigger Threshold,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Binary Addition,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Binary Subtraction,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Two's Complement,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Bitwise AND,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Bitwise OR,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Bitwise XOR,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Gray Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-BCD Converter,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Boolean Simplifier,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Karnaugh Map Helper,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Logic Gate Truth Table,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
