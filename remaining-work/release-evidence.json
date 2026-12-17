@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 678,
-    "distinct": 677,
+    "rows": 673,
+    "distinct": 672,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1199,6 +1199,114 @@
         }
       ],
       "sourceNature": "Repeated name-only source entries consolidated after validating their actual quantities and browser behavior.",
+      "sourceRows": 5,
+      "newNativeCards": 0,
+      "nativeCalculatorCards": 292
+    },
+    {
+      "id": "decibel-workbench-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "localCommit": "2020cc3f480530296c0f9edc9eb6dc3fa14a3369",
+        "tree": "fa4b5fdbdd65ebdd64cbc324f4b5ef15b4dadd3e",
+        "sourceNames": 5,
+        "newOperations": 6,
+        "newCards": 0,
+        "totalCards": 292,
+        "liveVerified": true,
+        "localModelsPassed": 86,
+        "localFullSuite": {
+          "total": 768,
+          "passed": 729,
+          "failed": 0,
+          "skipped": 39
+        },
+        "additionalBrowserPassed": 1,
+        "allRoutedBrowserPassed": true,
+        "allRoutedBrowserSeconds": 102,
+        "localBuiltArtifactSeconds": 51,
+        "releaseGate": "PR101 production success and repeated-name hallo cleanup before merge",
+        "note": "One additional browser test added after full-suite discovery; it passed separately. No source published yet.",
+        "parent": "2284294ba1fd1682cb748e7fdcd87ac234289653",
+        "pullRequest": 102,
+        "head": "bc89557d2f1b31819ac9069c1336db147612e52d",
+        "prCI": 50141980205,
+        "codeQL": 50141970737,
+        "published": true,
+        "prCIConclusion": "success",
+        "codeQLConclusion": "success",
+        "ciTests": {
+          "total": 807,
+          "passed": 806,
+          "failed": 0,
+          "skipped": 1
+        },
+        "repeatedCleanupVerified": true,
+        "repeatedCleanupMain": "20683e18cf06ff498a9efa7d91150929cb8c24e4",
+        "halloBacklogBeforeSha256": "dd4be15f7bc6c1e580b9ad32b9c40bec6299dde086e830d960384b9598fc5fc2",
+        "commit": "4719c3863d3c98de440390006f18c72610d5e152",
+        "mainCI": 50144518181,
+        "mainCodeQL": 50144516231,
+        "mainCIConclusion": "success",
+        "mainCodeQLConclusion": "success",
+        "productionRun": 50145706139,
+        "productionJob": 154636753921,
+        "productionConclusion": "success",
+        "featureAccepted": true,
+        "productionAttempt": 2,
+        "firstFailure": "pending-decibel-production-attempt1-failure.json",
+        "freshDeliveryProbeChecks": 21,
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "productionVerificationSeconds": 32,
+        "accountEndpointVerified": true,
+        "workerVersion": "474e81fd-e90c-47c1-a72a-3eb8b23b4477",
+        "unchangedRerun": true
+      },
+      "records": [
+        {
+          "sourceName": "dB Power Ratio",
+          "nativeToolId": "engineering-plus-power-ratio-db",
+          "modelIds": [
+            "db-to-power-ratio"
+          ],
+          "scope": "Positive power ratio from level difference using 10^(G/10); existing original mode computes 10 log10(Psignal/Pnoise)."
+        },
+        {
+          "sourceName": "dB Voltage Ratio",
+          "nativeToolId": "engineering-plus-voltage-ratio-db",
+          "modelIds": [
+            "db-to-voltage-ratio"
+          ],
+          "scope": "Positive voltage-amplitude magnitude ratio using 10^(G/20); original mode computes 20 log10(Vout/Vin). Power-gain equivalence requires equal impedances."
+        },
+        {
+          "sourceName": "dBm mW",
+          "nativeToolId": "engineering-plus-power-ratio-db",
+          "modelIds": [
+            "dbm-to-milliwatts"
+          ],
+          "scope": "Absolute power in milliwatts from dBm referenced to 1 mW; bounded -120 to +120 dBm."
+        },
+        {
+          "sourceName": "mW dBm",
+          "nativeToolId": "engineering-plus-power-ratio-db",
+          "modelIds": [
+            "milliwatts-to-dbm"
+          ],
+          "scope": "Absolute dBm level from positive milliwatts referenced to 1 mW; zero power has no finite dBm and is rejected."
+        },
+        {
+          "sourceName": "Sound Level Converter",
+          "nativeToolId": "engineering-plus-power-ratio-db",
+          "modelIds": [
+            "pressure-to-spl",
+            "spl-to-pressure"
+          ],
+          "scope": "Unweighted RMS airborne sound pressure and dB SPL using fixed p0=20 microPa. Not dBA/dBC, underwater reference, intensity, exposure or compliance."
+        }
+      ],
+      "sourceNature": "Name-only source entries with explicit nonlinear physical contracts; no generic runner or linear-unit substitution.",
       "sourceRows": 5,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
