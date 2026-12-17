@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 683,
-    "distinct": 679,
+    "rows": 678,
+    "distinct": 677,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1119,6 +1119,87 @@
       ],
       "sourceNature": "Name-only legacy entries; each receives a documented explicit conversion contract instead of generic arithmetic.",
       "nativeToolId": "units",
+      "newNativeCards": 0,
+      "nativeCalculatorCards": 292
+    },
+    {
+      "id": "repeated-names-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "localCommit": "bfd5a6a482f2d6e78af3f716a9ce5ef69fc97276",
+        "sourceNames": 2,
+        "sourceRows": 5,
+        "newCards": 0,
+        "totalCards": 292,
+        "liveVerified": true,
+        "localSuite": {
+          "total": 758,
+          "passed": 719,
+          "failed": 0,
+          "skipped": 39
+        },
+        "localBuiltArtifactSeconds": 65,
+        "releaseGate": "PR100 production success and hallo unit cleanup before merge",
+        "worktree": "/workspace/token-matrix-workbench",
+        "tree": "3ae7137e9e585348dfb4712fe9fc02b8ca416e2e",
+        "focusedBrowserPassed": true,
+        "existingClassificationBrowserPassed": true,
+        "localArtifactPassed": true,
+        "parent": "ea78e770a8926f4824a7c80fb27e26409400fada",
+        "pullRequest": 101,
+        "head": "1441e44c1ed0a3939cd62912cd941e303d5aeb9a",
+        "prCI": 50139436368,
+        "prCIConclusion": "success",
+        "codeQL": 50139430307,
+        "codeQLConclusion": "success",
+        "ciTests": {
+          "total": 796,
+          "passed": 795,
+          "failed": 0,
+          "skipped": 1
+        },
+        "halloBacklogBeforeSha256": "eaefcce1b1873acd29659e65652f6eb5cc4764d4b2dd7c62cad65e646fd16991",
+        "commit": "2284294ba1fd1682cb748e7fdcd87ac234289653",
+        "mainCI": 50141809881,
+        "mainCodeQL": 50141810213,
+        "unitCleanupVerified": true,
+        "unitCleanupMain": "ff4186e3e51ab3514eaaee8894706a5dad67a169",
+        "mainCIConclusion": "success",
+        "mainCodeQLConclusion": "success",
+        "productionRun": 50142949100,
+        "productionJob": 154619875239,
+        "featureAccepted": true,
+        "productionConclusion": "success",
+        "productionAttempt": 1,
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "productionVerificationSeconds": 39,
+        "workerVersion": "788f01f7-902a-4b6f-b55b-e5d199869102",
+        "accountEndpointVerified": true
+      },
+      "records": [
+        {
+          "sourceName": "Confusion Matrix",
+          "nativeToolId": "classification-metrics",
+          "sourceCategories": [
+            "Cybersecurity",
+            "Linux & Programming",
+            "Data & Analytics"
+          ],
+          "scope": "Binary confusion matrix with actual-positive/actual-negative rows, predicted-positive/predicted-negative columns, TP/FN/FP/TN counts and existing classification metrics; no reconstruction from summary rates."
+        },
+        {
+          "sourceName": "Date Difference",
+          "nativeToolId": "dates",
+          "sourceCategories": [
+            "Linux & Programming",
+            "Units & Engineering"
+          ],
+          "scope": "Exclusive civil calendar-day distance using two validated dates; UI reports absolute distance and separate end-date countdown status. Not working days, business hours, elapsed wall-clock hours or inclusive endpoint counting."
+        }
+      ],
+      "sourceNature": "Repeated name-only source entries consolidated after validating their actual quantities and browser behavior.",
+      "sourceRows": 5,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
     }
