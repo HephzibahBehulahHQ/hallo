@@ -1,0 +1,8 @@
+import fs from'node:fs';import path from'node:path';import crypto from'node:crypto';import assert from'node:assert/strict';
+const root=new URL('../',import.meta.url),j=JSON.parse(fs.readFileSync(new URL('cleanup-inventory.json',import.meta.url))),receipts=JSON.parse(fs.readFileSync(new URL('release-evidence.json',import.meta.url))),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+assert.equal(j.files.length,66);assert.equal(new Set(j.files.map(f=>f.originalPath)).size,66);assert.equal(j.sourceCommit,'bfad3633b8f2ffcbe14935f3d0f03343a086e9bf');
+for(const f of j.files){assert.match(f.originalSha256,/^[a-f0-9]{64}$/);assert.ok(f.action);assert.equal(fs.existsSync(new URL(f.originalPath,root)),f.originalPath==='README.md');if(f.destination){assert.ok(f.destination.startsWith('remaining-work/')&&!f.destination.split('/').includes('..'));assert.equal(sha(fs.readFileSync(new URL(f.destination,root))),f.pendingSha256);}}
+assert.ok(j.removedData.length>0);for(const r of j.removedData){assert.ok(r.source&&r.slot&&r.targetRecord&&r.proof);}
+assert.equal(receipts.completedSourceAudits,18);for(const k of['token','cyber']){assert.equal(receipts[k].liveVerified,true);assert.equal(receipts[k].featureAccepted,true);assert.match(receipts[k].commit,/^[a-f0-9]{40}$/);}
+assert.deepEqual(fs.readdirSync(root).filter(x=>x!=='.git').sort(),['README.md','remaining-work']);assert.equal(fs.existsSync(new URL('cross-domain/legacy-source/mega-tools.js',root)),false);
+console.log('PASS: all66 donor files accounted; only pending folder remains; retained hashes and both verified18-audit releases match.');

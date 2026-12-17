@@ -1,0 +1,57 @@
+{
+  "status": "Unverified residual source context; migrated records excluded",
+  "source": "knowledge-hub.js",
+  "content": {
+    "platforms": [
+      [
+        "Source",
+        "GitHub",
+        "Code, issues, workflows, releases and repository security."
+      ]
+    ],
+    "catalogs": [
+      {
+        "name": "NETWORKING TOOLS",
+        "sourceKey": "networkTools",
+        "description": "Packet analysis, discovery, DNS, routing, monitoring, emulation, firewalls, cloud and network engineering.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      },
+      {
+        "name": "KEYBOARD SHORTCUTS",
+        "sourceKey": "shortcuts",
+        "description": "Windows, Linux, browsers, terminals, editors, Git and analyst workflows.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      },
+      {
+        "name": "CYBERSECURITY POWER TRICKS",
+        "sourceKey": "powerTricks",
+        "description": "Small, practical workflow accelerators for investigation, learning and administration.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      },
+      {
+        "name": "WINDOWS COMMANDS",
+        "sourceKey": "windowsCommands",
+        "description": "Security-relevant Windows commands for authorized administration and defensive triage.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      },
+      {
+        "name": "LINUX COMMANDS & SHORTCUTS",
+        "sourceKey": "linuxCommands",
+        "description": "Linux commands and shell workflows for administration, investigation and pentesting labs.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      },
+      {
+        "name": "SUSPICIOUS ACTIVITY COMMANDS",
+        "sourceKey": "suspicious",
+        "description": "Read-only or investigative command patterns for finding unusual activity.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      },
+      {
+        "name": "PORTS & PROTOCOLS",
+        "sourceKey": "protocols",
+        "description": "Port numbers, transport protocols, network layers and common services.",
+        "status": "unreviewed catalogue idea; no quantity or functionality claim"
+      }
+    ]
+  }
+}

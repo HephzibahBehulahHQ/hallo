@@ -1,0 +1,68 @@
+{
+  "completedSourceAudits": 18,
+  "sourceCommit": "bfad3633b8f2ffcbe14935f3d0f03343a086e9bf",
+  "token": {
+    "head": "ef358f1055d615c99b8336c65869ffed4a01da48",
+    "localCommit": "80a4b1a51051624bdc9819659d111d8a28ce1a10",
+    "tree": "c6ceced950c0520eec2d520fd46f36ba000d532c",
+    "commit": "b50d81f1e109a5364307e59cc588e0fdd897baf9",
+    "pullRequest": 97,
+    "prCI": 49946903014,
+    "codeQL": 49946898951,
+    "mainCI": 49947810375,
+    "mainCodeQL": 49947809218,
+    "productionRun": 49948438126,
+    "productionJob": 153953955143,
+    "productionConclusion": "success",
+    "liveVerified": true,
+    "featureAccepted": true,
+    "sourceContracts": 13,
+    "nativeCalculatorCards": 291,
+    "ciTests": {
+      "total": 759,
+      "passed": 758,
+      "failed": 0,
+      "skipped": 1
+    },
+    "verifiedAssets": 21,
+    "verifiedNativeWorkflows": 291,
+    "localFocusedModelChecks": 15,
+    "liveEvidence": "final-token13-production-evidence.json",
+    "prEvidence": "final-token13-pr-evidence.json",
+    "execution": "Local browser transformations/arrays only; no account/backend changes"
+  },
+  "cyber": {
+    "head": "2e49b24edb778dfd717e233888c83b2d50441c6a",
+    "localCommit": "94c973315da3ea8a0a4174c2e7fec97bcb8700ec",
+    "tree": "289d0bb79ff2d4b2fa25cc2904745f2ab711822f",
+    "commit": "d2c47f7e43a604b246e9bb99aa750c9997d51c71",
+    "pullRequest": 32,
+    "prCI": 49947108325,
+    "codeQL": 49947106113,
+    "productionRun": 49947556176,
+    "productionConclusion": "success",
+    "liveVerified": true,
+    "featureAccepted": true,
+    "sourceContracts": 5,
+    "verifiedAssets": 59,
+    "nativeAnalysisTools": 22,
+    "modelChecks": 64,
+    "browserChecks": "five helpers plus transfer and method-reference regressions; four locales/themes, desktop/320px, fixed layout, keyboard, drafts, actual exports; account mocked for UI only",
+    "liveEvidence": "CYBER_FINAL_FIVE_LIVE_ASSETS.json",
+    "noCommandExecution": true,
+    "mainCodeQL": 49947555646,
+    "mainCodeQLConclusion": "success"
+  },
+  "originalSourceDecisions": {
+    "total": 301,
+    "native": 202,
+    "reference": 99,
+    "remaining": 0
+  },
+  "remainingLegacyNames": {
+    "rows": 765,
+    "distinct": 761,
+    "status": "unmatched names only; not implemented-tool counts"
+  },
+  "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product."
+}

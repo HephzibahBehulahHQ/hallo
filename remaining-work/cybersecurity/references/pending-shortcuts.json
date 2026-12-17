@@ -1,0 +1,57 @@
+{
+  "status": "Unverified residual source context; migrated records excluded",
+  "source": "cyber-os-data.js",
+  "content": {
+    "shortcuts": [
+      {
+        "id": "winh",
+        "platform": "Windows",
+        "keys": "Win + H",
+        "purpose": "Open voice typing.",
+        "use": "Hands-free note capture."
+      },
+      {
+        "id": "winr",
+        "platform": "Windows",
+        "keys": "Win + R",
+        "purpose": "Open Run.",
+        "use": "Launch diagnostics quickly."
+      },
+      {
+        "id": "taskmgr",
+        "platform": "Windows",
+        "keys": "Ctrl + Shift + Esc",
+        "purpose": "Open Task Manager.",
+        "use": "Process triage."
+      },
+      {
+        "id": "history",
+        "platform": "Linux",
+        "keys": "Ctrl + R",
+        "purpose": "Reverse-search shell history.",
+        "use": "Find previous commands."
+      },
+      {
+        "id": "interrupt",
+        "platform": "Linux",
+        "keys": "Ctrl + C",
+        "purpose": "Interrupt foreground command.",
+        "use": "Stop a command safely."
+      },
+      {
+        "id": "devtools",
+        "platform": "Browser",
+        "keys": "F12",
+        "purpose": "Open developer tools.",
+        "use": "Inspect web behavior."
+      },
+      {
+        "id": "palette",
+        "platform": "VS Code",
+        "keys": "Ctrl + Shift + P",
+        "purpose": "Command Palette.",
+        "use": "Find editor commands."
+      }
+    ]
+  }
+}

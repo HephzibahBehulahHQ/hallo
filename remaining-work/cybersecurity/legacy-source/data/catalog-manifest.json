@@ -1,0 +1,112 @@
+{
+  "version": "1.0",
+  "policy": "Targets are capacity goals. Loaded counts are calculated from validated records.",
+  "catalogs": {
+    "ports": {
+      "mode": "source-ingest",
+      "authority": [
+        "IANA Service Name and Transport Protocol Port Number Registry"
+      ]
+    },
+    "protocols": {
+      "mode": "source-ingest",
+      "authority": [
+        "IETF RFC Editor",
+        "IANA"
+      ]
+    },
+    "networkTools": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "official project documentation"
+      ]
+    },
+    "cybersecurityTools": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "official project documentation"
+      ]
+    },
+    "windowsCommands": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "Microsoft Learn"
+      ]
+    },
+    "powershell": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "Microsoft Learn"
+      ]
+    },
+    "linuxCommands": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "Linux man-pages",
+        "GNU manuals"
+      ]
+    },
+    "shortcuts": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "official OS/application documentation"
+      ]
+    },
+    "powerTricks": {
+      "mode": "curated-source-backed",
+      "authority": [
+        "official documentation"
+      ]
+    },
+    "detectionPatterns": {
+      "mode": "defensive-source-backed",
+      "authority": [
+        "MITRE ATT&CK",
+        "SigmaHQ",
+        "NIST"
+      ]
+    },
+    "frameworks": {
+      "mode": "source-backed",
+      "authority": [
+        "NIST",
+        "CIS",
+        "OWASP",
+        "IETF",
+        "ISO"
+      ]
+    },
+    "osintSources": {
+      "mode": "source-backed",
+      "authority": [
+        "official public registries and documentation"
+      ]
+    },
+    "securityTeams": {
+      "mode": "curated",
+      "authority": [
+        "NIST NICE Framework"
+      ]
+    },
+    "actorTaxonomy": {
+      "mode": "source-backed",
+      "authority": [
+        "MITRE ATT&CK",
+        "CISA"
+      ]
+    },
+    "documentation": {
+      "mode": "source-backed",
+      "authority": [
+        "primary documentation"
+      ]
+    },
+    "relationships": {
+      "mode": "generated-from-record-fields"
+    },
+    "games": {
+      "mode": "generated-from-knowledge-base"
+    }
+  },
+  "status": "Unverified future source-ingestion plans, not implemented inventories"
+}
