@@ -1,34 +1,22 @@
 name,category,status
-ADC Voltage,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Logic Level Check,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Fuse Energy,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Thermistor Beta,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Contact Load,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Switch Rating,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Connector Current,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Ground Fault Current,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Short Circuit Estimate,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Inrush Current,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Surge Energy,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Battery Discharge Time,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Solar Energy,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Solar Runtime,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Resistor Colour Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Resistor Tolerance,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Capacitor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Inductor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 SMD Resistor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 SMD Capacitor Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Low Pass Cutoff,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-High Pass Cutoff,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Band Pass Center,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Notch Frequency,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Op-Amp Gain,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Differential Gain,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Comparator Threshold,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Schmitt Trigger Threshold,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Binary to Hex,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-Hex to Binary,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Binary Addition,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Binary Subtraction,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Two's Complement,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
@@ -36,7 +24,6 @@ Bitwise AND,Electrical & Electronics,requires domain-variable/equation/UI review
 Bitwise OR,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Bitwise XOR,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Gray Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
-ASCII Code,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 BCD Converter,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Boolean Simplifier,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
 Karnaugh Map Helper,Electrical & Electronics,requires domain-variable/equation/UI review; old runner is generic
