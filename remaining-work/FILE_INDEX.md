@@ -28,7 +28,6 @@ Unverified source variants and residual reference context. A name match does not
 | `cybersecurity/legacy-source/quiz.js` | pending-unverified-source-variant |
 | `engineering/legacy-source/engineering-calculators-local.js` | pending-unverified-source-variant |
 | `engineering/legacy-source/engineering-library.js` | pending-unverified-source-variant |
-| `engineering/legacy-source/engineering-reference.js` | pending-unverified-source-variant |
 | `programming/legacy-source/terminal-emulator.js` | pending-unverified-source-variant |
 | `programming/legacy-source/terminal-expansion.js` | pending-source-variant-with-migrated-data-removed |
 | `programming/legacy-source/terminal.js` | pending-unverified-source-variant |

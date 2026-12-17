@@ -1761,5 +1761,142 @@
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
     }
+  ],
+  "sourceVariantBatches": [
+    {
+      "id": "retained-electrical-reference-1",
+      "originalPath": "engineering/legacy-source/engineering-reference.js",
+      "originalSha256": "5bc9f84c9b4b0e6a4dfa6be7fa20606b665eea4687cac9dbd985b746f84a19a4",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "status": "ACCEPTED LIVE: full signed source contracts reviewed and verified",
+        "worktree": "/workspace/token-signed-reference-workbench",
+        "branch": "codex/signed-electrical-reference",
+        "baseLocalCommit": "76279080c806e43dfedd83945636fc4682af0f92",
+        "parentReleaseMain": "a1da204580dbcb315bd2ca412bd8b38001a67df5",
+        "sourceVariant": "engineering-reference.js",
+        "sourceSHA256": "5bc9f84c9b4b0e6a4dfa6be7fa20606b665eea4687cac9dbd985b746f84a19a4",
+        "receivingWorktree": "/workspace/token-signed-reference-workbench",
+        "newCards": 0,
+        "totalCards": 292,
+        "readingEntries": 286,
+        "modelRegistryCount": 64,
+        "energyOperationsUnchanged": 5,
+        "changes": [
+          "New solveSignedDCCircuit supports five known pairs with actual signed V/I/R/P, nonzero divisors, open/undetermined resistance. R/P alone is unsupported for signed orientation.",
+          "Same DC widget gains one explicit reference convention selector; passive default/quick form preserved, per-convention drafts isolated. Four locales and actual signed export metadata.",
+          "Existing electrical-work/power/duration modes now accept signed net energy/power; compatible signs and nonnegative time, zero-divisor errors. No extra energy operations or cards.",
+          "Three existing reading-method notes updated; same286records. Manifest24definitions/38feedrows unchanged, pending8signedcases now actual8verifiedreceivercases with explicitnormalization.",
+          "sourceRetirementReady=true records localimplementation coverage ONLY; no donorfile retired or production acceptance."
+        ],
+        "localChecks": {
+          "signedDCPureAndOldDC": 8,
+          "oldDCBrowserPlusSignedModels": 5,
+          "signedDCFourLocaleBrowser": true,
+          "energyModelsWithOldInversePhysical": 79,
+          "signedEnergyFourLocaleBrowser": true,
+          "signedSourceFinalModels": 14,
+          "allEightDonorCasesExecuted": true
+        },
+        "fullLocalSuite": {
+          "status": "failed; retained honestly",
+          "total": 838,
+          "pass": 826,
+          "fail": 9,
+          "cancelled": 2,
+          "skip": 1,
+          "durationSeconds": 449,
+          "log": "signed-reference-full-suite.log",
+          "diagnosis": "4197 occupied by completed owned preview; browser timeout cascade",
+          "affectedFilesRerun": {
+            "total": 25,
+            "pass": 25,
+            "fail": 0,
+            "durationSeconds": 98,
+            "log": "signed-reference-existing-browser-isolated.log"
+          }
+        },
+        "published": true,
+        "liveVerified": true,
+        "featureAccepted": true,
+        "fullSourceAcceptance": true,
+        "sourceSignedParityReviewed": true,
+        "remainingActions": [
+          "Retire only verified engineering-reference.js through the guarded donor cleanup; leave the other pending sources and names untouched."
+        ],
+        "localCommit": "cef33afbca367ee85863356d5ed5399a36467fe8",
+        "tree": "c2e19b7038116db48a45f4e82e28282007ee9b9e",
+        "remoteCommit": "534f394519faf5afd53ce124131eb6efdfa6a758",
+        "pr": 108,
+        "localRelease": {
+          "assetHashes": 21,
+          "offlineWorkflows": 292,
+          "fourLocales": true,
+          "mobileKeyboardPrivacy": true,
+          "durationSeconds": 45,
+          "log": "signed-reference-final-local-release.log"
+        },
+        "merged": true,
+        "commit": "cd95b1901ffcadf4beeaa3d875fbc5fec1af2860",
+        "prCI": 50178950436,
+        "prCIConclusion": "success",
+        "codeQL": 50178945217,
+        "codeQLConclusion": "success",
+        "ciSuite": {
+          "total": 838,
+          "passed": 837,
+          "failed": 0,
+          "skipped": 1
+        },
+        "ciArtifact": {
+          "assets": 21,
+          "nativeWorkflows": 292,
+          "seconds": 34
+        },
+        "mainCI": 50180021046,
+        "mainCIConclusion": "success",
+        "productionRun": 50180976564,
+        "productionJob": 154753466652,
+        "productionConclusion": "success",
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "workerVersion": "a8207cab-7174-442f-aef5-3a906af79592",
+        "productionSuite": {
+          "total": 838,
+          "passed": 837,
+          "failed": 0,
+          "skipped": 1
+        },
+        "productionVerificationSeconds": 36,
+        "productionEvidence": "signed-reference-production-evidence.log",
+        "sourceDefinitionTuples": 24,
+        "sourceFormulaFeedRows": 38,
+        "liveFeatureProof": {
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "seconds": 59.78,
+          "normalTLS": true,
+          "actualAnonymousGuestAccess": true,
+          "accountMocked": false,
+          "fourLocales": true,
+          "widths": [
+            1440,
+            320
+          ],
+          "log": "signed-reference-live-feature.log",
+          "sourceBinding": "SIGNED_LIVE_FIXTURE_BINDING.json"
+        }
+      },
+      "definitionTuples": 24,
+      "formulaFeedRows": 38,
+      "formulaFamilies": 3,
+      "localFormulaReferences": 33,
+      "alreadyVerifiedCyberCalculations": 5,
+      "receiverManifestPath": "docs/migrations/hallo/RETAINED_ENGINEERING_REFERENCE.json",
+      "receiverManifestSha256": "77fa43f5c8574e61e1abb6d81a3aa00c9813de9a118cff9d5c38762416085fdd",
+      "scope": "Native DC branches and Wh/W duration, all definition tuples and formula-feed receivers. Retire only the obsolete selector/DOM wrapper; no generic runner is imported."
+    }
   ]
 }
