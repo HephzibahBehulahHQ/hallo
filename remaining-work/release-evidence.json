@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 665,
-    "distinct": 665,
+    "rows": 663,
+    "distinct": 663,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1473,6 +1473,107 @@
       ],
       "sourceNature": "Eight name-only source rows resolve to two output-format modes and five verified existing statistical contracts, with no new cards.",
       "sourceRows": 8,
+      "newNativeCards": 0,
+      "nativeCalculatorCards": 292
+    },
+    {
+      "id": "statistical-rates-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "localCommit": "d6966ca4fba718803eb27a5547a6e7a90a9a874d",
+        "tree": "71bdd7c12ca2d52753847742c8c5b91c014bfaff",
+        "parent": "ba450f2134f02c817e68fdd12b90a8c7f859c85a",
+        "sourceNames": 2,
+        "sourceRows": 2,
+        "newCards": 0,
+        "totalCards": 292,
+        "published": true,
+        "liveVerified": true,
+        "localSuite": {
+          "total": 782,
+          "passed": 740,
+          "failed": 0,
+          "skipped": 42
+        },
+        "localFocusedModelRegressionPassed": true,
+        "localContractBrowserTests": 5,
+        "localRegressionsBrowserPassed": true,
+        "localBuiltArtifactSeconds": 60,
+        "releaseGate": "Wait for PR106main968388 production acceptance of notation features and hallo8row cleanup, then refreshed PR104 CI/security. No force pushes, no duplicate cards.",
+        "pullRequest": 104,
+        "head": "752139ac83f7d4a9717972b557f06610b518e800",
+        "prCI": 50162647279,
+        "codeQL": 50162637640,
+        "originalPublishedHead": "ff9429ea704d8326258b03f5b1a1a036eba2b87b",
+        "refreshMergeParent": "96838822e9151e40058c601d2b0943f163145d7a",
+        "refUpdate": "fast-forward merge, expected old head, no force push",
+        "node24RefreshFocusedTestsPassed": 5,
+        "prCIConclusion": "success",
+        "codeQLConclusion": "success",
+        "ciSuite": {
+          "total": 820,
+          "passed": 819,
+          "failed": 0,
+          "skipped": 1
+        },
+        "ciArtifact": {
+          "assets": 21,
+          "nativeWorkflows": 292,
+          "seconds": 32
+        },
+        "previousRefreshedHead": "67d9a4e507da23207ec41abe3e39882b7af1d5e3",
+        "previousNode24CI": {
+          "run": 50158920484,
+          "conclusion": "success",
+          "tests": 820,
+          "passed": 819,
+          "failed": 0,
+          "skipped": 1,
+          "artifactSeconds": 32
+        },
+        "isolationRefreshFocusedTestsPassed": 6,
+        "commit": "ec8ab0a8fca77438e4a0e00d96d26baf7c2d5c45",
+        "merged": true,
+        "halloBacklogBeforeSha256": "090a087a796147dc415c29a7f3b1e1d2602e34710535567f2ffbcbf916881161",
+        "mainCI": 50164742038,
+        "productionRun": 50165630685,
+        "productionJob": 154699945924,
+        "productionConclusion": "success",
+        "featureAccepted": true,
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "evidence": "pending-rates-final-production-evidence.log",
+        "productionSuite": {
+          "total": 820,
+          "passed": 819,
+          "failed": 0,
+          "skipped": 1
+        },
+        "productionVerificationSeconds": 51,
+        "workerVersion": "cb240fac-f3b5-4179-bb67-a35a302baaf2"
+      },
+      "records": [
+        {
+          "sourceName": "False Positive Rate",
+          "nativeToolId": "classification-metrics",
+          "metric": "falsePositiveRatePercent",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "scope": "Binary FPR = 100 FP/(FP+TN), undefined with no actual negatives. Computed directly from supplied counts, not a false-discovery rate or a system detection claim."
+        },
+        {
+          "sourceName": "SMAPE",
+          "nativeToolId": "ai-model-error-change",
+          "metric": "smape",
+          "sourceCategories": [
+            "Data & Analytics"
+          ],
+          "scope": "Symmetric mean absolute percentage error = (200/n) sum |y-yhat|/(|y|+|yhat|), bounded 0–200%. A both-zero pair contributes zero by the stated convention. All supplied pairs remain in the denominator; not MAPE."
+        }
+      ],
+      "sourceNature": "Two name-only source entries receive explicit actual metrics in existing count and paired-data editors.",
+      "sourceRows": 2,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
     }

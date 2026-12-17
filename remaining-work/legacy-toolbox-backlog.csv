@@ -453,7 +453,6 @@ MTTD,Cybersecurity,requires domain-variable/equation/UI review; old runner is ge
 MTTR Security,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Detection Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Alert Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-False Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Risk Reduction,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Control Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Asset Exposure,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
@@ -580,7 +579,6 @@ Covariance,Data & Analytics,requires domain-variable/equation/UI review; old run
 Spearman Correlation,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Regression Slope,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Regression Intercept,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
-SMAPE,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 ROC AUC Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Proportion CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Mean CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
