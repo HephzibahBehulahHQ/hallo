@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 658,
-    "distinct": 658,
+    "rows": 656,
+    "distinct": 656,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1687,6 +1687,79 @@
       "sourceRows": 5,
       "newNativeTools": 0,
       "nativeAnalysisModes": 22
+    },
+    {
+      "id": "existing-massflow-conveyor-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "commit": "a1da204580dbcb315bd2ca412bd8b38001a67df5",
+        "tree": "23ba98744aa1d6458668b9817fcde8be128c5c3c",
+        "productionRun": 50174180527,
+        "productionJob": 154729811308,
+        "productionConclusion": "success",
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "workerVersion": "6ae825b3-1439-4239-bcb0-7c865828c95f",
+        "liveVerified": true,
+        "featureAccepted": true,
+        "sourceNames": 2,
+        "sourceRows": 2,
+        "newCards": 0,
+        "halloBacklogBeforeSha256": "c0081b2f99d19e164c5a50c503f8cd0f40ae29b383dc3bcfd3e7eb2a82835ae9",
+        "scope": "Exact deduplication to already released native mass-flow and single-lane conveyor models. This does not retire any original source variant.",
+        "liveBrowserProof": "EXISTING_MASSFLOW_CONVEYOR_AUDIT.json",
+        "liveBrowserChecks": 16,
+        "liveBrowserNormalTLS": true,
+        "liveTestReadiness": "Wait for offline cache and real anonymous guest access; do not fill the protected inert workspace before its lease resolves.",
+        "retiredSourceVariants": 0
+      },
+      "records": [
+        {
+          "sourceName": "Mass Flow Rate",
+          "nativeToolId": "engineering-mass-flow",
+          "sourceCategories": [
+            "Units & Engineering"
+          ],
+          "values": [
+            1000,
+            0.02
+          ],
+          "expected": [
+            20
+          ],
+          "scope": "Steady mass flow m_dot = rho Q. Density rho in kg/m³ and volumetric flow Q in m³/s produce kg/s. Nonnegative magnitudes, finite inputs; not a compressible network solver.",
+          "inputs": {
+            "mass_flow_rho": 1000,
+            "mass_flow_Q": 0.02
+          }
+        },
+        {
+          "sourceName": "Conveyor Throughput",
+          "nativeToolId": "conveyor-throughput",
+          "sourceCategories": [
+            "Automation & PLC"
+          ],
+          "values": [
+            30,
+            25,
+            10
+          ],
+          "expected": [
+            120,
+            1200
+          ],
+          "scope": "Steady single-lane belt model. Speed in m/min, centre-to-centre item pitch in cm and run time in min produce items/min and floor-complete item count. Positive speed/pitch; nonnegative time; no downtime or multi-lane queue model.",
+          "inputs": {
+            "beltMetresPerMinute": 30,
+            "itemPitchCm": 25,
+            "conveyorRunMinutes": 10
+          }
+        }
+      ],
+      "sourceNature": "Generic pending names have no trustworthy original numerical contract. Exact deduplication to existing native, scoped engineering models; no donor runner imported.",
+      "sourceRows": 2,
+      "newNativeCards": 0,
+      "nativeCalculatorCards": 292
     }
   ]
 }

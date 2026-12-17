@@ -159,7 +159,6 @@ Pump Flow,Automation & PLC,requires domain-variable/equation/UI review; old runn
 Pump Power,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 Fan Affinity,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 Conveyor Speed,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
-Conveyor Throughput,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 Belt Length,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 Motor Gearbox,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
 Industrial Ethernet,Automation & PLC,requires domain-variable/equation/UI review; old runner is generic
@@ -646,7 +645,6 @@ Complex Magnitude,Units & Engineering,requires domain-variable/equation/UI revie
 Complex Phase,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Matrix Dimension,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Linear Equation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Mass Flow Rate,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Density,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Specific Gravity,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Heat Transfer,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
