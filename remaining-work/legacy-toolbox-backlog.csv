@@ -645,74 +645,15 @@ Process Capability,Data & Analytics,requires domain-variable/equation/UI review;
 Pareto Helper,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Histogram Bins,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Scatter Plot Guide,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
-Length Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Area Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Volume Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Mass Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Force Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Energy Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Power Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Pressure Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Temperature Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Time Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Frequency Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Speed Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Acceleration Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Torque Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Voltage Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Current Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Resistance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Conductance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Capacitance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Inductance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Charge Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Magnetic Flux Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Flux Density Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Illuminance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Luminance Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Sound Level Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Angle Converter,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Radians Degrees,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-kPa Bar,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-bar kPa,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-mmHg kPa,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-W BTU/h,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-BTU/h W,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-kWh MJ,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-MJ kWh,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-L gal,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-gal L,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-m3 L,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-L m3,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-kg lb,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-lb kg,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-mm inch,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-inch mm,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-m2 ft2,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-ft2 m2,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-m3 ft3,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-ft3 m3,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Pa psi,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-psi Pa,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 dB Power Ratio,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 dB Voltage Ratio,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 dBm mW,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 mW dBm,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Percent Decimal,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Decimal Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-ppm Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Percent ppm,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Ratio Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Scientific Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-SI Prefix,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Metric Prefix,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Binary Prefix,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Time Seconds,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Time Minutes,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Time Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Days Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Weeks Days,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Date Difference,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Working Days,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Business Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
@@ -730,8 +671,6 @@ Complex Phase,Units & Engineering,requires domain-variable/equation/UI review; o
 Matrix Dimension,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Linear Equation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Unit Prefix Helper,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Temperature Delta,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Mass Flow Rate,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Density,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Specific Gravity,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
