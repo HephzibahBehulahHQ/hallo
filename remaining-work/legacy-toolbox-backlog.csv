@@ -456,7 +456,6 @@ Alert Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner
 False Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 True Positive Rate,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Precision Recall,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Confusion Matrix,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Risk Reduction,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Control Coverage,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Asset Exposure,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
@@ -498,7 +497,6 @@ Threat Model STRIDE,Cybersecurity,requires domain-variable/equation/UI review; o
 Attack Surface Inventory,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Process Count,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 Thread Count,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
-Date Difference,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 Time Zone Offset,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 CSV Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 YAML Notes,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
@@ -575,7 +573,6 @@ Query Cost Notes,Linux & Programming,requires domain-variable/equation/UI review
 CSV Column Helper,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 Data Cleaning Checklist,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 Sampling Size,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
-Confusion Matrix,Linux & Programming,requires domain-variable/equation/UI review; old runner is generic
 Percentile,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Quartile,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 MAD,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
@@ -589,7 +586,6 @@ Regression Intercept,Data & Analytics,requires domain-variable/equation/UI revie
 SMAPE,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Specificity,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Sensitivity,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
-Confusion Matrix,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 ROC AUC Notes,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Proportion CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
 Mean CI,Data & Analytics,requires domain-variable/equation/UI review; old runner is generic
@@ -654,7 +650,6 @@ mW dBm,Units & Engineering,requires domain-variable/equation/UI review; old runn
 Ratio Percent,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Scientific Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Engineering Notation,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
-Date Difference,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Working Days,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Business Hours,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
 Cone Volume,Units & Engineering,requires domain-variable/equation/UI review; old runner is generic
