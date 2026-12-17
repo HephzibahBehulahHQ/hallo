@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 656,
-    "distinct": 656,
+    "rows": 652,
+    "distinct": 652,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1758,6 +1758,216 @@
       ],
       "sourceNature": "Generic pending names have no trustworthy original numerical contract. Exact deduplication to existing native, scoped engineering models; no donor runner imported.",
       "sourceRows": 2,
+      "newNativeCards": 0,
+      "nativeCalculatorCards": 292
+    },
+    {
+      "id": "native-thermal-and-quantity-overlap-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "status": "ACCEPTED LIVE: four canonical quantities; zero new cards",
+        "worktree": "/workspace/token-thermal-workbench",
+        "branch": "codex/signed-thermal-quantities",
+        "parent": "cd95b1901ffcadf4beeaa3d875fbc5fec1af2860",
+        "sourceNames": 4,
+        "newCards": 0,
+        "totalCards": 292,
+        "readingEntries": 286,
+        "sourceVariantsRetired": 0,
+        "localFocusedTests": 6,
+        "localFocusedPassed": 6,
+        "existingModelTests": 272,
+        "existingModelsPassed": 272,
+        "localBuildPassed": true,
+        "localReleaseLog": "thermal-quantity-local-release.log",
+        "firstFocusedFailure": "Test incorrectly expected Ohm Law search to exclude the separate multi-resistor series model. Verified both actual model identities; assert both unique cards and exactly one canonical DC entry. No application suppression of valid related results.",
+        "liveVerified": true,
+        "featureAccepted": true,
+        "published": true,
+        "localCommit": "e57daced16613bb1503f20d1d301ea8181884841",
+        "tree": "44e982ad5556f24d2a1e86d785f23474b790e505",
+        "remoteHead": "11f3f27510f849e1894df8d26dae9197172b7ebc",
+        "pr": 109,
+        "localFinalTests": 273,
+        "localFinalPassed": 273,
+        "localFinalFailed": 0,
+        "localFinalLog": "thermal-quantity-labelled-final-tests.log",
+        "localRelease": {
+          "verifiedAssets": 21,
+          "nativeWorkflows": 292,
+          "fourLocales": true,
+          "mobileKeyboardPrivacy": true,
+          "seconds": 37,
+          "log": "thermal-quantity-labelled-final-release.log"
+        },
+        "dependencySymlinkRemoved": true,
+        "receivingWorktreeClean": true,
+        "remainingActions": [
+          "Retire only the four verified pending names with the guarded CSV cleanup. Do not retire original source variants."
+        ],
+        "prCI": 50184970645,
+        "codeQL": 50184965552,
+        "codeQLConclusion": "success",
+        "liveFixturePrepared": "THERMAL_LIVE_FIXTURE_BINDING.json",
+        "commit": "eb0304f33603aea6308d77281e5ba34dacc42e84",
+        "merged": true,
+        "prCIConclusion": "success",
+        "ciSuite": {
+          "total": 844,
+          "passed": 843,
+          "failed": 0,
+          "skipped": 1
+        },
+        "ciArtifact": {
+          "assets": 21,
+          "nativeWorkflows": 292,
+          "seconds": 30
+        },
+        "mainCI": 50185827934,
+        "mainCIConclusion": "success",
+        "productionRun": 50186454416,
+        "productionConclusion": "success",
+        "productionJob": 154772335479,
+        "productionSuite": {
+          "total": 844,
+          "passed": 843,
+          "failed": 0,
+          "skipped": 1
+        },
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "workerVersion": "d90f6d05-1d46-4781-8daf-4805795b30d2",
+        "productionVerificationSeconds": 31,
+        "productionEvidence": "thermal-quantity-production-evidence.log",
+        "sourceRows": 4,
+        "receivingWorktree": "/workspace/token-thermal-workbench",
+        "halloNamesRetired": 0,
+        "sourceNamesList": [
+          "Density",
+          "Heat Transfer",
+          "Thermal Expansion",
+          "Ohm Law"
+        ],
+        "fullSourceAcceptance": false,
+        "halloBacklogBeforeSha256": "bd3759ad7d4f858e3392973c93c931c92f08f3ffa0317cefd2812af4d62da7e2",
+        "liveFeatureProof": {
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "seconds": 38.63,
+          "normalTLS": true,
+          "actualAnonymousGuestAccess": true,
+          "accountMocked": false,
+          "fourLocales": true,
+          "widths": [
+            1440,
+            320
+          ],
+          "nativeToolJourneys": 32,
+          "log": "thermal-quantity-live-feature.log",
+          "fixtureBinding": "THERMAL_LIVE_FIXTURE_BINDING.json"
+        }
+      },
+      "records": [
+        {
+          "sourceName": "Density",
+          "nativeToolId": "fundamentals-density",
+          "sourceCategories": [
+            "Units & Engineering"
+          ],
+          "values": [
+            1000,
+            2
+          ],
+          "expected": [
+            500
+          ],
+          "equation": "rho = m / V",
+          "scope": "Mass m in kg and positive volume V in m³ give density in kg/m³. Nonnegative mass; finite values, no material identification.",
+          "outputQuantities": [
+            {
+              "symbol": "ρ",
+              "unit": "kg/m³"
+            }
+          ]
+        },
+        {
+          "sourceName": "Heat Transfer",
+          "nativeToolId": "engineering-heat-flow",
+          "sourceCategories": [
+            "Units & Engineering"
+          ],
+          "values": [
+            1,
+            1000,
+            -10
+          ],
+          "expected": [
+            -10000
+          ],
+          "equation": "P = m_dot cp (Tout - Tin)",
+          "scope": "Mass flow kg/s, specific heat capacity J/(kg K), signed temperature difference K produce signed heat transfer W. Constant cp, no phase change or equipment sizing.",
+          "outputQuantities": [
+            {
+              "symbol": "P",
+              "unit": "W"
+            }
+          ]
+        },
+        {
+          "sourceName": "Thermal Expansion",
+          "nativeToolId": "engineering-thermal-expansion",
+          "sourceCategories": [
+            "Units & Engineering"
+          ],
+          "values": [
+            1.2e-05,
+            2,
+            -50
+          ],
+          "expected": [
+            -0.0012
+          ],
+          "equation": "deltaL = alpha L0 deltaT",
+          "scope": "Signed coefficient 1/K, nonnegative initial length m and signed temperature difference K produce length change m. Constant-coefficient small-change approximation; no material certification.",
+          "outputQuantities": [
+            {
+              "symbol": "ΔL",
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "sourceName": "Ohm Law",
+          "nativeToolId": "fundamentals-ohm-current",
+          "sourceCategories": [
+            "Units & Engineering"
+          ],
+          "values": [
+            24,
+            6
+          ],
+          "expected": [
+            4,
+            96
+          ],
+          "equation": "I = V / R; P = V I",
+          "scope": "Existing DC editor: the quick form uses nonnegative applied voltage V and positive resistance Ω, returning A and W. Its existing advanced editor also supports other known pairs and an explicit signed algebraic convention; no additional Ohm-law card.",
+          "outputQuantities": [
+            {
+              "symbol": "I",
+              "unit": "A"
+            },
+            {
+              "symbol": "P",
+              "unit": "W"
+            }
+          ]
+        }
+      ],
+      "sourceNature": "Generic historical title list, not trusted numerical implementations. Reuse real scoped native calculators; no generic runner is imported.",
+      "sourceRows": 4,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
     }
