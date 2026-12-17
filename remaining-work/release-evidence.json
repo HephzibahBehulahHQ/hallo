@@ -60,9 +60,179 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 765,
-    "distinct": 761,
+    "rows": 752,
+    "distinct": 748,
     "status": "unmatched names only; not implemented-tool counts"
   },
-  "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product."
+  "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
+  "remainingToolBatches": [
+    {
+      "id": "electrical-components-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunTokenCalculator",
+      "receipt": {
+        "pullRequest": 98,
+        "head": "b5fd1011b141c0be1aea33fda026aade7fd586e4",
+        "tree": "3727be59dcb14f87be62b9592d4a3ff178317f0f",
+        "localCommit": "b3f64d7fa269ec89bfa7f7a9124d6d939b3515b8",
+        "parent": "b50d81f1e109a5364307e59cc588e0fdd897baf9",
+        "originalHead": "2d9946194f1263d8b21b264e55a227a737d052bb",
+        "firstCI": 50124957368,
+        "firstCIConclusion": "failure: stale291 route count; tests775/776 passed,1skip, nofailedtests",
+        "localArtifact": "PASS21assets292workflows4localeofflineprivacy47s",
+        "sourceNames": 13,
+        "newScopedContracts": 6,
+        "deduplicatedExistingNames": 7,
+        "newCards": 1,
+        "totalCards": 292,
+        "liveVerified": true,
+        "halloBacklogBeforeSha256": "b5b8842d8a2d2e47725a6e4509949dcba55cbd1da6fee08a4e4a28b5a692c047",
+        "commit": "b5f8678f70a496362481ce4503fd07c751ee35ea",
+        "prCI": 50126250358,
+        "prCIConclusion": "success",
+        "codeQL": 50126238443,
+        "codeQLConclusion": "success",
+        "ciTests": {
+          "total": 776,
+          "passed": 775,
+          "failed": 0,
+          "skipped": 1
+        },
+        "prArtifactVerificationSeconds": 38,
+        "mainCI": 50127618716,
+        "mainCIConclusion": "success",
+        "mainCodeQL": 50127621165,
+        "mainCodeQLConclusion": "success",
+        "productionRun": 50128557209,
+        "productionJob": 154574970632,
+        "featureAccepted": true,
+        "productionConclusion": "success",
+        "productionAttempt": 2,
+        "verifiedAssets": 21,
+        "verifiedNativeWorkflows": 292,
+        "liveEvidence": "pending-components-final-production-evidence.json",
+        "firstProductionFailure": "pending-components-first-production-failure.json",
+        "deliveryRecheck": "pending-components-delivery-recheck.json",
+        "sourceScope": "PENDING_COMPONENT_BATCH.json:6 scoped new names,7 proved existing equivalents;1 new card;no unsupported waveform/fuse certification claims"
+      },
+      "records": [
+        {
+          "sourceName": "ADC Voltage",
+          "nativeToolId": "adc-code-step",
+          "modelIds": [
+            "adc-code-voltage"
+          ],
+          "scope": "Ideal unipolar zero-based N-bit quantizer bin bounds/midpoint, plus separately labelled endpoint interpolation."
+        },
+        {
+          "sourceName": "Logic Level Check",
+          "nativeToolId": "adc-code-step",
+          "modelIds": [
+            "logic-threshold-check"
+          ],
+          "scope": "Receiver VIL/VIH threshold classification only, including undefined region. No hardware compatibility or maximum-rating claim."
+        },
+        {
+          "sourceName": "Resistor Tolerance",
+          "nativeToolId": "ohms-law-series",
+          "modelIds": [
+            "resistor-tolerance-range"
+          ],
+          "scope": "Named nominal ohms and symmetric percentage manufacturing tolerance; distinct from the existing absolute-delta generic tolerance mode."
+        },
+        {
+          "sourceName": "Thermistor Beta",
+          "nativeToolId": "component-thermistor-beta",
+          "modelIds": [
+            "ntc-beta-resistance",
+            "ntc-beta-temperature"
+          ],
+          "scope": "NTC beta approximation in Kelvin, both directions, declared bounded domain. No calibration or self-heating model."
+        },
+        {
+          "sourceName": "Surge Energy",
+          "nativeToolId": "fundamentals-energy-cost",
+          "modelIds": [
+            "rectangular-pulse-energy"
+          ],
+          "scope": "Constant nonnegative rectangular V/I pulse only: E=VIt. Arbitrary surge waveform integration and equipment withstand are not claimed."
+        },
+        {
+          "sourceName": "Fuse Energy",
+          "nativeToolId": "fundamentals-energy-cost",
+          "modelIds": [
+            "rectangular-pulse-i2t"
+          ],
+          "scope": "Explicitly I²t in A²s for a constant-current rectangular pulse; not joules and not fuse selection/coordination."
+        },
+        {
+          "sourceName": "Battery Discharge Time",
+          "nativeToolId": "engineering-plus-current-runtime",
+          "modelIds": [],
+          "disposition": "deduplicated-existing-native",
+          "scope": "Ideal constant-current Ah/A runtime in hours; no Peukert, temperature or battery discharge-curve model."
+        },
+        {
+          "sourceName": "Low Pass Cutoff",
+          "nativeToolId": "rc-charge-time",
+          "modelIds": [
+            "rc-filter-cutoff"
+          ],
+          "disposition": "deduplicated-existing-native",
+          "scope": "Both first-order ideal unloaded RC topologies share fc=1/(2πRC). Reuse one corner-frequency mode; not an arbitrary higher-order filter design."
+        },
+        {
+          "sourceName": "High Pass Cutoff",
+          "nativeToolId": "rc-charge-time",
+          "modelIds": [
+            "rc-filter-cutoff"
+          ],
+          "disposition": "deduplicated-existing-native",
+          "scope": "Both first-order ideal unloaded RC topologies share fc=1/(2πRC). Reuse one corner-frequency mode; not an arbitrary higher-order filter design."
+        },
+        {
+          "sourceName": "Op-Amp Gain",
+          "nativeToolId": "engineering-plus-voltage-ratio-db",
+          "modelIds": [
+            "opamp-non-inverting-gain",
+            "opamp-inverting-gain"
+          ],
+          "disposition": "deduplicated-existing-native",
+          "scope": "Ideal resistor-ratio closed-loop gain for inverting/non-inverting circuits; no rails, saturation, bandwidth or stability claim."
+        },
+        {
+          "sourceName": "Binary to Hex",
+          "nativeToolId": "bases",
+          "modelIds": [],
+          "disposition": "deduplicated-existing-native",
+          "configuration": {
+            "fromBase": 2,
+            "toBase": 16
+          },
+          "scope": "Exact signed integer base conversion with BigInt, no fixed-width overflow or floating-point coercion."
+        },
+        {
+          "sourceName": "Hex to Binary",
+          "nativeToolId": "bases",
+          "modelIds": [],
+          "disposition": "deduplicated-existing-native",
+          "configuration": {
+            "fromBase": 16,
+            "toBase": 2
+          },
+          "scope": "Exact signed integer base conversion with BigInt, no fixed-width overflow or floating-point coercion."
+        },
+        {
+          "sourceName": "ASCII Code",
+          "nativeToolId": "text",
+          "modelIds": [],
+          "textMode": "ascii-code",
+          "disposition": "deduplicated-existing-native",
+          "scope": "Numeric decimal ASCII0–127 to actual character; control characters displayed escaped. Same native operation as the already migrated ASCII Converter."
+        }
+      ],
+      "sourceNature": "The old entries are names backed by a generic runner, not validated source implementations. These are explicit bounded native implementations, not claims of every possible interpretation of a title.",
+      "newNativeCards": 1,
+      "nativeCalculatorCards": 292
+    }
+  ]
 }

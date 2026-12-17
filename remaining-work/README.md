@@ -1,6 +1,6 @@
 # Remaining development backlog
 
-Work stops here after the final eighteen audited source contracts are released. Nothing in this folder is presented as a completed product.
+Migration continues in verified batches. Completed names are removed only after the receiving product passes its live release checks; the records are kept in release-evidence.json. Nothing remaining in this folder is presented as a completed product.
 
 | Folder | Remaining work |
 |---|---|
