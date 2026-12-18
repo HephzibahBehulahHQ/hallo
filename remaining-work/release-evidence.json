@@ -60,8 +60,8 @@
     "remaining": 0
   },
   "remainingLegacyNames": {
-    "rows": 652,
-    "distinct": 652,
+    "rows": 642,
+    "distinct": 642,
     "status": "unmatched names only; not implemented-tool counts"
   },
   "rule": "Only completed and verified migrated content is removed. Remaining source variants are unverified and must not be deployed as a product.",
@@ -1970,6 +1970,184 @@
       "sourceRows": 4,
       "newNativeCards": 0,
       "nativeCalculatorCards": 292
+    },
+    {
+      "id": "security-reference-notes-1",
+      "receivingRepository": "HephzibahBehulahHQ/AdigunCyberSpace",
+      "receipt": {
+        "status": "ACCEPTED LIVE: ten reference entries; cleanup/handoff next",
+        "worktree": "/workspace/cyber-reference-notes-workbench",
+        "branch": "codex/security-reference-notes",
+        "parent": "563a43f0bd2dd4debf7d778ab85f04ec3806d428",
+        "goal": "Migrate ten explicit security notes/checklists into existing knowledge subjects, with genuine supported practice links where available. No new tool cards and no original knowledge-record edits.",
+        "sourceNames": 10,
+        "liveVerified": true,
+        "featureAccepted": true,
+        "sourceVariantsRetired": 0,
+        "localCommit": "827f587ba524c181d4d1911af35f225c5261a705",
+        "tree": "0cab8e8d24e68b26b0a0c273e673597bbbb38a4a",
+        "remoteHead": "18292f2884842945c153613326bb56c50bd029eb",
+        "pr": 36,
+        "prCI": 50189264483,
+        "codeQL": 50189261440,
+        "localNodeTests": 75,
+        "localNodePassed": 75,
+        "localNewBrowserPassed": true,
+        "localExistingMethodBrowserPassed": true,
+        "localExistingSubjectBrowserPassed": true,
+        "primarySourceLinks200": 10,
+        "analysisModes": 22,
+        "newAnalysisModes": 0,
+        "knowledgeRecords": 624,
+        "knowledgeSubjects": 416,
+        "referenceNotes": 10,
+        "userPauseRequested": true,
+        "scope": "Finish current ten only, verified donor cleanup and handoff, repository hygiene checks; then pause. No further batch.",
+        "merged": true,
+        "commit": "12a27ed604a6c81e64d09a525b767b5cd571b8b4",
+        "prCIConclusion": "success",
+        "codeQLConclusion": "success",
+        "ciNodeTests": 75,
+        "ciNodePassed": 75,
+        "ciLearningTests": 390,
+        "ciBrowserPassed": true,
+        "sourceNamesList": [
+          "Security Header Checklist",
+          "CSRF Token Notes",
+          "Authentication Checklist",
+          "Authorization Checklist",
+          "Session Checklist",
+          "MFA Checklist",
+          "SSH Key Notes",
+          "Container Security Checklist",
+          "Kubernetes Security Checklist",
+          "OWASP API Checklist"
+        ],
+        "sourceRows": 10,
+        "productionRun": 50189697437,
+        "productionBuildJob": 154783542154,
+        "productionDeployJob": 154784860787,
+        "productionConclusion": "success",
+        "verifiedAssets": 60,
+        "liveUIAccountMocked": true,
+        "liveBrowserPassed": true,
+        "liveBrowserJourneys": 80,
+        "liveTLS": "normal certificate verification",
+        "liveAssetProof": "CYBER_SECURITY_NOTES_LIVE_ASSETS.json",
+        "liveBrowserProof": "security-notes-live-browser.log",
+        "productionEvidence": "security-notes-production-evidence.log",
+        "notesSHA256": "45d269af18bfff9e0463418c91a865563665064111959bffb50d482e3f35e05c",
+        "halloBacklogBeforeSha256": "550cda923a3682d972c0738eb66834d3903c85311b54eebb85233542faa49e01",
+        "fullSourceAcceptance": false
+      },
+      "records": [
+        {
+          "sourceName": "Security Header Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-headers",
+          "methodId": "review-security-header-checklist",
+          "kind": "reference-only",
+          "scope": "Manual response and browser review. This entry does not fetch or scan a website."
+        },
+        {
+          "sourceName": "CSRF Token Notes",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-csrf",
+          "methodId": "review-csrf-token-notes",
+          "kind": "reference-only",
+          "scope": "Design notes, not a token generator or a claim that the current application is protected."
+        },
+        {
+          "sourceName": "Authentication Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-auth",
+          "methodId": "review-authentication-checklist",
+          "kind": "reference-only",
+          "scope": "Manual design review. The linked exercise analyses fictional denied-login events; it does not configure accounts."
+        },
+        {
+          "sourceName": "Authorization Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-authorization",
+          "methodId": "review-authorization-checklist",
+          "kind": "reference-only",
+          "scope": "Manual policy review. The linked browser lab models object ownership only."
+        },
+        {
+          "sourceName": "Session Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-session",
+          "methodId": "review-session-checklist",
+          "kind": "reference-only",
+          "scope": "Manual review; the linked lab is an isolated expiry/revocation model, not an account-service configuration tool."
+        },
+        {
+          "sourceName": "MFA Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-mfa",
+          "methodId": "review-mfa-checklist",
+          "kind": "reference-only",
+          "scope": "Reference guidance only. This reader does not enrol or verify an MFA factor."
+        },
+        {
+          "sourceName": "SSH Key Notes",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "hallo-2",
+          "methodId": "review-ssh-key-notes",
+          "kind": "reference-only",
+          "scope": "Documentation, not a key-upload service or an SSH client. No private key is requested."
+        },
+        {
+          "sourceName": "Container Security Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "hallo-141",
+          "methodId": "review-container-security-checklist",
+          "kind": "reference-only",
+          "scope": "Manual review. The linked local Docker lab teaches isolated network segmentation, not complete container hardening."
+        },
+        {
+          "sourceName": "Kubernetes Security Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "hallo-166",
+          "methodId": "review-kubernetes-security-checklist",
+          "kind": "reference-only",
+          "scope": "Manual checklist only. No cluster is contacted or configured by this page."
+        },
+        {
+          "sourceName": "OWASP API Checklist",
+          "sourceCategories": [
+            "Cybersecurity"
+          ],
+          "nativeReferenceId": "topic-api",
+          "methodId": "review-owasp-api-checklist",
+          "kind": "reference-only",
+          "scope": "Manual review. The linked browser exercise covers object ownership, not a complete API scan."
+        }
+      ],
+      "sourceNature": "Historical generic note/checklist titles are replaced with actual topic-specific review guidance, not calculator or scanner execution.",
+      "sourceRows": 10,
+      "newNativeCards": 0,
+      "nativeAnalysisModes": 22,
+      "knowledgeSubjects": 416,
+      "kind": "reference-only"
     }
   ],
   "sourceVariantBatches": [

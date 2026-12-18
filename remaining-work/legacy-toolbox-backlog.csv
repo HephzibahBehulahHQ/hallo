@@ -413,21 +413,14 @@ CORS Header Helper,Cybersecurity,requires domain-variable/equation/UI review; ol
 CSP Directive Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 HSTS Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 SRI Hash Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Security Header Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 OWASP Category Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 OWASP ASVS Map,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-OWASP API Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 OWASP Top 10 Map,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 SQL Injection Concept,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 XSS Context Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-CSRF Token Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 SSRF Concept Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Path Traversal Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Command Injection Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Authentication Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Authorization Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Session Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-MFA Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Password Policy,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Account Lockout,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Access Review,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
@@ -477,11 +470,8 @@ Linux Permission Helper,Cybersecurity,requires domain-variable/equation/UI revie
 chmod Octal,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Process Signal Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Cron Expression Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-SSH Key Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 SSH Port Helper,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Sudoers Notes,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Container Security Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
-Kubernetes Security Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Cloud IAM Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Secret Exposure Checklist,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
 Threat Model STRIDE,Cybersecurity,requires domain-variable/equation/UI review; old runner is generic
